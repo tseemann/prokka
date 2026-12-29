@@ -430,6 +430,9 @@ sed '/^##FASTA/Q' prokka.gff > nosequence.gff
 
 ### Mandatory
 
+* __Perl >= 5.26__  
+Required for `List::Util::uniq` (`List::Util >= 1.45`) and core Perl modules  
+
 * __BioPerl__  
 Used for input/output of various file formats  
 _Stajich et al, The Bioperl toolkit: Perl modules for the life sciences. Genome Res. 2002 Oct;12(10):1611-8._
