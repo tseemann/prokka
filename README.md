@@ -48,9 +48,11 @@ prokka --version
 ### Docker
 Maintained by [STAPHB](https://hub.docker.com/u/staphb):
 ```
-
 docker pull staphb/prokka:latest
 docker run staphb/prokka:latest prokka --version
+
+# Mount the current working directory so Prokka can read input files and write output
+docker run --rm -v "$PWD:/data" -w /data staphb/prokka:latest prokka contigs.fa
 ```
 
 ### Singularity
