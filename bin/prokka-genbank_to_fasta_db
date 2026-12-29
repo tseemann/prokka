@@ -54,7 +54,10 @@ while (my $seq = $in->next_seq) {
       $id = TAG($f, $idtag);
       last if $id;
     }
-    $id or die "\nFeature #$counter does not have any of these tags: @TRYIDTAG".Dumper($f);
+    if (!$id) {
+      warn "WARNING: skipping feature #$counter (missing @TRYIDTAG)\n";
+      next;
+    }
     $counter++;
     print STDERR "[$counter] ", $seq->display_id, " | $id | $prod\n" if $verbose;
     
