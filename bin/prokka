@@ -646,7 +646,7 @@ if ($rfam) {
           'product' => $x[1],
           'inference' => "COORDINATES:profile:$tool",
           'accession' => $x[2],
-          'Note' => '"' . join(' ', @x[26..$#x]) . '"',
+          'note' => join(' ', @x[26..$#x]),
         }
       );
       $num_ncrna++;    
