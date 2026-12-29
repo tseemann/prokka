@@ -63,7 +63,7 @@ uniprot_sprot_bacteria.dat.gz :
 uniprot_sprot_archaea.dat.gz :
 	wget https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/taxonomic_divisions/uniprot_sprot_archaea.dat.gz
 
-uniprot_sprot_virsues.dat.gz :
+uniprot_sprot_viruses.dat.gz :
 	wget https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/taxonomic_divisions/uniprot_sprot_viruses.dat.gz
 			
 clean :

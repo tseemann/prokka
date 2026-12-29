@@ -19,7 +19,7 @@ v1.11 - 15 Feb 2015
 * Option --proteins now supports .GBK/.EMBL files directly!
 * Support for user supplied HMM via --hmms [Connor Driscoll]
 * Add Prodigal -c option when in metagenome mode [Daan Speth]
-* Wierd coordinate errors with long Spades contig names [Stephan Pabinger]
+* Weird coordinate errors with long Spades contig names [Stephan Pabinger]
 * Replaced dodgy OSX aragorn binary [Yevgeny Nikolaichik]
 * Handle translation table 25 [Mads Albertsen]
 * Fix semantically incorrect GFF3 output [Marc Hoeppner]
@@ -30,7 +30,7 @@ v1.11 - 15 Feb 2015
 * Workaround tbl2asn bug with COORDINATES:profile [Wiep Smits]
 * Provide MD5 checksum for website download [Willem VA Viljoen]
 * Hopefully slightly improved cleanup_product() function
-* Ensure released are tagged on github for Linux Brew [Shaun Jackman]
+* Ensure releases are tagged on github for Linux Brew [Shaun Jackman]
 * Check databases exist before searching against them
 * Updated bundled binaries
 
@@ -41,8 +41,8 @@ v1.10 - 28 July 2014
 * Improved cleanup_product [Connor Skennerton]
 * Bug fix: aragorn tmRNA parsing [Connor Skennerton]
 * New --depends option to list all dependencies
-* Check for exes needed for --setupdb before attemping it [nsoranzo]
-* Bug fix: missing ID on 'gene' feature tytpes [Chris Fields]
+* Check for exes needed for --setupdb before attempting it [nsoranzo]
+* Bug fix: missing ID on 'gene' feature types [Chris Fields]
 * Upgraded minced to 0.1.6 to avoid out-by-1 bug
 * Bug fix: Bio::RootI file handle issues in latest BioPerl [Chris Fields]
 * Bug fix: --setupdb doesn't have bundled binaries in PATH [Connor Skennerton]
@@ -92,7 +92,7 @@ v1.7 - 3 Sep 2013
 * complete overhaul of method of using GNU parallel, twice as fast now!
 * add support for my BARRNAP rRNA predictor software, will use before RNAmmer
 * added --norrna flag to disable rRNA searching
-* added --notrna flaf to disable tRNA searching
+* added --notrna flag to disable tRNA searching
 * add --plasmid option to enable /plasmid in 'source' tag
 * add .txt output file summarising feature counts
 * added name/version/author to --help output
@@ -101,7 +101,7 @@ v1.7 - 3 Sep 2013
 * filtered hypothetical/UPF/DUF proteins from all HMMs
 * put TIGRFAMs before Cdd as COG names showing their age now
 * bug: didn't check if <contigs.fa> was a readable, non-empty file
-* option --moncontig renamed to --moncontiglen (backward compatible)
+* option --mincontig renamed to --mincontiglen (backward compatible)
 * default value for --mincontig set to 1 rather than 0
 * exit if input fasta file doesn't contain any valid sequences
 * added new binaries/{linux,darwin}, only used if not already installed
@@ -115,7 +115,7 @@ v1.6 - 7 Aug 2013
 * fixed bug where --centre '' caused faulty /protein_id and no CDS in .gbk
 * new --metagenome for working with fragmented genomes (sets prodigal --meta)
 * new --compliant option to auto-set options for NCBI submission
-* dont remove CDS overlapping ncRNA found via --rfam
+* don't remove CDS overlapping ncRNA found via --rfam
 * document the "tbl2asn" out of date problem!
 * add --gnu option to parallel and require version XXX
 * fixed problem where .gbk had no CDS features (added "-a s" to tbl2asn)
@@ -144,7 +144,7 @@ v1.5 - 9 Sep 2012
 * added support for tmRNA (ssrA/10S) features from Aragorn
 * added support for Infernal/cmscan 1.1 against Rfam
 * added a "Bug" to docs
-* consisified some warning messages
+* consistified some warning messages
 * added LICENSE for Rfam and Pfam
 * removed redundant sprot fasta files: prokka/db/kingdom/*/sprot
 

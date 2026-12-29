@@ -23,7 +23,7 @@ Prokka has served the community well for over a decade.
 I can no longer maintain it, so, with my blessing
 and gratitude, 
 [Oliver Schwengers](https://github.com/oschwengers)
-has taken the bacterial annotation toruch and
+has taken the bacterial annotation torch and
 developed
 [Bakta](https://github.com/oschwengers/bakta)
 which is a modern version of Prokka with better
@@ -111,7 +111,7 @@ singularity exec prokka.sif prokka -h
 % less mydir/EHEC_06072012.err
 
 # Add final details using Sequin
-% sequin mydir/EHEC_0607201.sqn
+% sequin mydir/EHEC_06072012.sqn
 ```
 
 ### NCBI Genbank submitter
@@ -133,7 +133,7 @@ singularity exec prokka.sif prokka -h
 % prokka --compliant --centre UoN --outdir PRJEB12345 --locustag EHEC --prefix EHEC-Chr1 contigs.fa
 
 # Check to see if anything went really wrong
-% less PRJNA123456/EHEC-Chr1.err
+% less PRJEB12345/EHEC-Chr1.err
 
 # Install and run Sanger Pathogen group's Prokka GFF3 to EMBL converter
 # available from https://github.com/sanger-pathogens/gff3toembl
@@ -176,7 +176,7 @@ singularity exec prokka.sif prokka -h
 | .gbk | This is a standard Genbank file derived from the master .gff. If the input to prokka was a multi-FASTA, then this will be a multi-Genbank, with one record for each sequence. |
 | .fna | Nucleotide FASTA file of the input contig sequences. |
 | .faa | Protein FASTA file of the translated CDS sequences. |
-| .ffn | Nucleotide FASTA file of all the prediction transcripts (CDS, rRNA, tRNA, tmRNA, misc_RNA) |
+| .ffn | Nucleotide FASTA file of all the predicted transcripts (CDS, rRNA, tRNA, tmRNA, misc_RNA) |
 | .sqn | An ASN1 format "Sequin" file for submission to Genbank. It needs to be edited to set the correct taxonomy, authors, related publication etc. |
 | .fsa | Nucleotide FASTA file of the input contig sequences, used by "tbl2asn" to create the .sqn file. It is mostly the same as the .fna file, but with extra Sequin tags in the sequence description lines. |
 | .tbl | Feature Table file, used by "tbl2asn" to create the .sqn file. |
@@ -206,7 +206,7 @@ singularity exec prokka.sif prokka -h
       --locustag [X]    Locus tag prefix (default 'PROKKA')
       --increment [N]   Locus tag counter increment (default '1')
       --gffver [N]      GFF version (default '3')
-      --compliant       Force Genbank/ENA/DDJB compliance: --genes --mincontiglen 200 --centre XXX (default OFF)
+      --compliant       Force Genbank/ENA/DDBJ compliance: --genes --mincontiglen 200 --centre XXX (default OFF)
       --centre [X]      Sequencing centre ID. (default '')
     Organism details:
       --genus [X]       Genus name (default 'Genus')
@@ -252,14 +252,14 @@ you have [specially formatted it for Prokka](#fasta-database-format).
 Instead of letting `prodigal` train its gene model on the contigs you
 provide, you can pre-train it on some good closed reference genomes first
 using the `prodigal -t` option. Once you've done that, provide `prokka`
-the training file using the `--prodgialtf` option.
+the training file using the `--prodigaltf` option.
 
 ### Option: --rawproduct
 
 Prokka annotates proteins by using sequence similarity to other proteins in its database,
-or the databases the user provides via `--proteins`. By default, Prokka tries to "cleans" the
+or the databases the user provides via `--proteins`. By default, Prokka tries to "clean" the
 `/product` names to ensure they are compliant with Genbank/ENA conventions. 
-Some of the main things it does is:
+Some of the main things it does are:
 
 * set vague names to `hypothetical protein`
 * consistifies terms like `possible`, `probable`, `predicted`, ... to `putative`
@@ -284,7 +284,7 @@ sensitive HMM databases are searched using HMMER3.
 The three core databases, applied in order, are:
 
 1. [ISfinder](https://isfinder.biotoul.fr/):
-Only the tranposase (protein) sequences; the whole transposon is not annotated.
+Only the transposase (protein) sequences; the whole transposon is not annotated.
 
 2. [NCBI Bacterial Antimicrobial Resistance Reference Gene Database](https://www.ncbi.nlm.nih.gov/bioproject/313047):
 Antimicrobial resistance genes curated by NCBI.
@@ -296,7 +296,7 @@ For each `--kingdom` we include curated proteins with evidence that
 and (iii) have an evidence level ("PE") of 2 or lower, which
 corresponds to experimental mRNA or proteomics evidence.
 
-#### Making a Core Databases
+#### Making Core Databases
 
 If you want to modify these core databases, the included script
 `prokka-uniprot_to_fasta_db`, along with the official `uniprot_sprot.dat`,
@@ -313,7 +313,7 @@ will first use a BLAST database which is Genus specific.  Prokka comes with
 a set of databases for the most common Bacterial genera; type prokka
 `--listdb` to see what they are.
 
-#### Adding a Genus Databases
+#### Adding Genus Databases
 
 If you have a set of Genbank files and want to create a new Genus database,
 Prokka comes with a tool called `prokka-genbank_to_fasta_db` to help.  For
@@ -379,12 +379,12 @@ Prokka is a contraction of "prokaryotic annotation".  It's also relatively
 unique within Google, and also rhymes with a native Australian marsupial
 called the quokka.
 
-* __Can I annotate by eukaryote genome with Prokka?__  
+* __Can I annotate my eukaryotic genome with Prokka?__  
 No.  Prokka is specifically designed for Bacteria, Archaea and Viruses.  It
 can't handle multi-exon gene models; I would recommend using MAKER 2 for
 that purpose.
 
-* __Why does Prokka keeps on crashing when it gets to the "tbl2asn" stage?__  
+* __Why does Prokka keep on crashing when it gets to the "tbl2asn" stage?__  
 It seems that the tbl2asn program from NCBI "expires" after 6-12 months, and
 refuses to run.  Unfortunately you need to install a newer version which you
 can download from [here](http://www.ncbi.nlm.nih.gov/genbank/tbl2asn2/).
@@ -455,7 +455,7 @@ Finds transfer RNA features (tRNA)
 _Laslett D, Canback B. ARAGORN, a program to detect tRNA genes and tmRNA genes in nucleotide sequences. Nucleic Acids Res. 2004 Jan 2;32(1):11-6._
 
 * __Barrnap__  
-Used to predict ribosomal RNA features (rRNA). My licence-free replacement for RNAmmmer.  
+Used to predict ribosomal RNA features (rRNA). My licence-free replacement for RNAmmer.  
 _Manuscript under preparation._
 
 * __HMMER3__  

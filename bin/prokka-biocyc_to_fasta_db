@@ -16,7 +16,7 @@ $datadir or die "please specify BioCyc --datadir";
 my $dna_fh = get_file('dnaseq.fsa', "dna sequences");
 my $aa_fh = get_file('*.aa', "amino acid sequences");
 my $gene_fh = get_file('genes.col', "gene annotations");
-my $ec_fh = get_file('gene_association.*cyc', "gene assocation terms");
+my $ec_fh = get_file('gene_association.*cyc', "gene association terms");
 
 my %seq;
 my %short2long;

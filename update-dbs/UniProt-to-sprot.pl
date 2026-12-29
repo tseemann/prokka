@@ -28,7 +28,7 @@ while (<ARGV>)
   next if not $frag and $entry->isFragment;
   next if not $frag and $entry->DEs->hasFragment;
 
-  # Too short or to long?
+  # Too short or too long?
   my $L = length($entry->SQs->seq);
   next if $minlen > 0 and $L < $minlen;
   next if $maxlen > 0 and $L > $maxlen;
@@ -90,7 +90,7 @@ while (<ARGV>)
   
   $prod ||= $HYPO;
 
-  # skip hypthetical proteins, unless user has overridden this with --hypo
+  # skip hypothetical proteins, unless user has overridden this with --hypo
   next if !$hypo and $prod eq $HYPO;
 
   $ec ||= $blank;

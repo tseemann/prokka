@@ -205,7 +205,7 @@ sub check_tool {
       my($s) = qx($t->{GETVER});
       if (defined $s) {
         chomp $s;
-        $s =~ $t->{REGEXP} or err("Coult not parse version from '$s'");;
+        $s =~ $t->{REGEXP} or err("Could not parse version from '$s'");;
         $t->{VERSION} = version->declare("$1");
         msg("Determined $toolname version is $t->{VERSION} from '$s'");
         if (defined $t->{MINVER} and $t->{VERSION} < version->declare("$t->{MINVER}") ) {
@@ -338,7 +338,7 @@ my $in = shift @ARGV or err("Please supply a contig FASTA file on the command li
 $locustag ||= generate_locus_tag($in);
 
 if ($compliant) {
-  msg("Enabling options to ensure Genbank/ENA/DDJB submission compliance.");
+  msg("Enabling options to ensure Genbank/ENA/DDBJ submission compliance.");
   $addgenes = 1;
   $centre ||= 'Prokka';
   $mincontiglen = 200;
@@ -464,7 +464,7 @@ while (my $seq = $fin->next_seq) {
   $fout->write_seq($seq);
 
   $seq{$id}{DNA} = $seq;
-  push @seq, $id;  # this array it used to preserve original contig order
+  push @seq, $id;  # this array is used to preserve original contig order
   $total_bp += $seq->length;
 }
 $ncontig > 0 or err("FASTA file '$in' contains no suitable sequence entries");
@@ -957,7 +957,7 @@ if (-r $IS_db) {
 }
 
 # https://www.ncbi.nlm.nih.gov/bioproject/PRJNA313047
-# if there is an AMR (antimicrobial resitance) database we use that early on
+# if there is an AMR (antimicrobial resistance) database we use that early on
 my $AMR_db = "$dbdir/kingdom/$kingdom/AMR";
 if (-r $AMR_db) {
   push @database, {
@@ -1080,7 +1080,7 @@ else {
       next;
     }
 
-    # create a unqiue output name so we can save them in --debug mode
+    # create a unique output name so we can save them in --debug mode
     my $outname = "$prefix.".basename($db->{DB}).".tmp.$$";
 
     # we write out all the CDS which haven't been annotated yet and then search them
@@ -1152,7 +1152,7 @@ else {
       $cds{$pid}->add_tag_value('gene', $gene) if $gene;
       # https://www.ncbi.nlm.nih.gov/genbank/collab/db_xref/
       $cds{$pid}->add_tag_value('db_xref', "COG:$COG") if $COG;  # GFF3/TSV only
-      # only add /inference if this DB has a proper SRC to atrribute to
+      # only add /inference if this DB has a proper SRC to attribute to
       $cds{$pid}->add_tag_value('inference', $db->{SRC}.$hit->name) if $db->{SRC};
     }
     msg("Cleaned $num_cleaned /product names") if $num_cleaned > 0;
@@ -1281,7 +1281,7 @@ for my $sid (@seq) {
            'ID'        => $mrna_id, # Add suffix to ID for GFF output
          },
       );
-      # Make a Parent tag from the CDS to the gene
+      # Make a Parent tag from the CDS to the mRNA
       $f->add_tag_value('Parent', $mrna_id);
       # copy the /gene from the CDS
       if (my $gENE = TAG($f, 'gene')) {
@@ -1756,7 +1756,7 @@ sub setOptions {
     {OPT=>"locustag=s",  VAR=>\$locustag, DEFAULT=>'', DESC=>"Locus tag prefix [auto]"},
     {OPT=>"increment=i",  VAR=>\$increment, DEFAULT=>1, DESC=>"Locus tag counter increment"},
     {OPT=>"gffver=i",  VAR=>\$gffver, DEFAULT=>3, DESC=>"GFF version"},
-    {OPT=>"compliant!",  VAR=>\$compliant, DEFAULT=>0, DESC=>"Force Genbank/ENA/DDJB compliance: --addgenes --mincontiglen 200 --centre XXX"},
+    {OPT=>"compliant!",  VAR=>\$compliant, DEFAULT=>0, DESC=>"Force Genbank/ENA/DDBJ compliance: --addgenes --mincontiglen 200 --centre XXX"},
     {OPT=>"centre=s",  VAR=>\$centre, DEFAULT=>'', DESC=>"Sequencing centre ID."},
     {OPT=>"accver=i",  VAR=>\$accver, DEFAULT=>1, DESC=>"Version to put in Genbank file"},
 #    {OPT=>"scaffolds!",  VAR=>\$scaffolds, DEFAULT=>0, DESC=>"Break scaffoldings into contigs and create .AGP file"},

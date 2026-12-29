@@ -28,7 +28,7 @@ while (<>) {
       join('~~~',
         '',    # /EC_number
         $f[3], # /gene
-        $f[9], # /productr
+        $f[9], # /product
         '',    # COG
       ),
       "\n";
