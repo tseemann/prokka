@@ -46,7 +46,7 @@ use Bio::Tools::GuessSeqFormat;
 my @CMDLINE = ($0, @ARGV);
 my $OPSYS = $^O;
 my $EXE = $FindBin::RealScript;
-my $VERSION = "1.15.6";
+my $VERSION = "1.15.7";
 my $AUTHOR = 'Torsten Seemann <torsten.seemann@gmail.com>';
 my $URL = 'https://github.com/tseemann/prokka';
 my $PROKKA_PMID = '24642063';
@@ -724,13 +724,13 @@ if ($prodigaltf and ! -r $prodigaltf) {
     err("Cannot open specified training file for reading: ", $prodigaltf);
 }
 my $totalbp = sum( map { $seq{$_}{DNA}->length } @seq);
-my $prodigal_mode = ($totalbp >= 100000 && !$metagenome) || defined $prodigaltf ? 'single' : 'meta';
+my $prodigal_mode = ($totalbp >= 100000 && !$metagenome) || $prodigaltf ? 'single' : 'meta';
 msg("Contigs total $totalbp bp, so using $prodigal_mode mode");
 my $num_cds=0;
 my $cmd = "prodigal -i \Q$outdir/$prefix.fna\E -c -m -g $gcode -p $prodigal_mode -f sco -q";
 if ($prodigaltf and -r $prodigaltf) {
   msg("Gene finding will be aided by Prodigal training file: $prodigaltf");
-  $cmd .= " -t '$prodigaltf'";
+  $cmd .= " -t \Q$prodigaltf\E";
 }
 msg("Running: $cmd");
 open my $PRODIGAL, '-|', $cmd;
@@ -799,9 +799,9 @@ for my $sid (@seq) {
 # Find signal peptide leader sequences
 
 if ($tools{signalp}->{HAVE}) {
-  my $sigpver = substr $tools{signalp}{VERSION}, 0, 1;  # first char, expect 3, 4 or 5
+  my ($sigpver) = ($tools{signalp}{VERSION} =~ m/(\d+)/);  # major version, expect 3, 4 or 5
 
-  if ($kingdom eq 'Bacteria' and $sigpver==3 || $sigpver==4 || $sigpver==5) {
+  if ($kingdom eq 'Bacteria' and defined $sigpver and ($sigpver==3 || $sigpver==4 || $sigpver==5)) {
     if ($gram) {
       $gram = $gram =~ m/\+|[posl]/i ? 'gram+' : 'gram-';
       msg("Looking for signal peptides at start of predicted proteins");
@@ -1265,7 +1265,7 @@ for my $sid (@seq) {
       }
       push @{ $seq{$sid}{FEATURE} }, $g;
     }
-    if ($addmrna) {
+    if ($addmrna and $f->primary_tag eq 'CDS') {
       # make a 'sister' mRNA feature for the CDS feature
       # (ideally it would encompass the UTRs as well, but we don't know them)
       my $mrna_id = "${ID}_mRNA";
@@ -1440,9 +1440,11 @@ delfile("$outdir/$prefix.gbf");
 # Some final log output
 
 msg("Output files:");
-foreach (qx(find \Q$outdir\E -type f -name "$prefix.*")) {
-  chomp;
-  msg($_);
+if (opendir my $dh, $outdir) {
+  for my $f (sort grep { index($_, "$prefix.") == 0 && -f "$outdir/$_" } readdir($dh)) {
+    msg("$outdir/$f");
+  }
+  closedir $dh;
 }
 msg("Annotation finished successfully.");
 my $endtime = localtime;
@@ -1659,15 +1661,15 @@ sub setup_db {
   }
 
   check_tool('hmmpress');
-  for my $hmm (<$dbdir/hmm/*.{hmm,hmm.gz}>) {
-    msg("Pressing HMM database: $hmm");
-    # We may need to uncompress first
-    if ($hmm =~ m/^(.*?)\.gz$/) {
-      msg("Uncompressing: $hmm");
-      my $hmm_u = $1;
-      runcmd("gzip -dc \Q$hmm\E > \Q$hmm_u\E");
-      $hmm = $hmm_u;
+  for my $hmm_gz (<$dbdir/hmm/*.hmm.gz>) {
+    (my $hmm_u = $hmm_gz) =~ s/\.gz$//;
+    if (! -r $hmm_u) {
+      msg("Uncompressing: $hmm_gz");
+      runcmd("gzip -dc \Q$hmm_gz\E > \Q$hmm_u\E");
     }
+  }
+  for my $hmm (<$dbdir/hmm/*.hmm>) {
+    msg("Pressing HMM database: $hmm");
     runcmd("hmmpress \Q$hmm\E");
   }
 
