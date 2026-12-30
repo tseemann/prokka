@@ -829,7 +829,7 @@ if ($tools{signalp}->{HAVE}) {
 
   if ($kingdom eq 'Bacteria' and defined $sigpver and ($sigpver==3 || $sigpver==4 || $sigpver==5)) {
     if ($gram) {
-      $gram = $gram =~ m/\+|[posl]/i ? 'gram+' : 'gram-';
+      $gram = $gram =~ m/\+|pos/i ? 'gram+' : 'gram-';
       msg("Looking for signal peptides at start of predicted proteins");
       msg("Treating $kingdom as $gram");
       my $spoutfn = "$outdir/signalp.faa";
