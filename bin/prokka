@@ -525,7 +525,7 @@ else {
     }   
     msg("@x");
     # in linear mode (-l) we can get -ve coordinates
-    $x[2] =~ m/(c)?\[-?(\d+),(\d+)\]/;
+    next unless $x[2] =~ m/(c)?\[(-?\d+),(-?\d+)\]/;
     my($revcom, $start, $end) = ($1,$2,$3);
 
     # bug fix for aragorn when revcom trna ends at start of contig!
