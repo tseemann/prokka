@@ -1209,7 +1209,7 @@ else {
 }
 
 if ($proteins) {
-  delfile( map { "$outdir/proteins.$_" } qw(psq phr pin) );
+  delfile( grep { -e $_ } map { "$outdir/proteins.$_" } qw(psq phr pin pdb pjs pot ptf pto) );
 }
 
 # . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
