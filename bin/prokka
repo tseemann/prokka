@@ -1039,7 +1039,7 @@ if ($usegenus) {
     };    
   }  
   else {
-    msg("Skipping genus-specific proteins as can't see $dbdir/$genus");
+    msg("Skipping genus-specific proteins as can't see $dbdir/genus/$genus.pin");
   }
 }
 else {
