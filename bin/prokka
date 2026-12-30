@@ -90,9 +90,9 @@ my $BIDEC = '(\d+\.\d+)';  # pattern of NN.NN for versions that can be compared
 
 my %tools = (
   'parallel' => {
-    GETVER  => "parallel --minversion 20130422 2>/dev/null",
+    GETVER  => "parallel --minversion 20180522 2>/dev/null",
     REGEXP  => qr/^(\d+)/,
-    MINVER  => "20130422",
+    MINVER  => "20180522",
     NEEDED  => 1,
   },
   'aragorn' => {
@@ -1143,14 +1143,19 @@ else {
     # **** PARALLEL RUN! ****
     #
     my $faa_bytes = -s $faa_name;
-    my $bsize = int($faa_bytes / $cpus / 2); # div 2 to allow for slow vs fast subtasks?
-    my $paropts = $cpus > 0 ? " -j $cpus" : "";
-
     my $bls_name = "$outdir/$outname.".$db->{FMT};
     my $err_name = "$outdir/$outname.err";
-    my $parcmd =
-      "cat \Q$faa_name\E | ${PARALLELCMD}$paropts --block $bsize --recstart '>' --pipe". 
-      " $cmd > \Q$bls_name\E 2> \Q$err_name\E";
+    my $parcmd;
+    if ($cpus <= 1 || $count < 20 || $faa_bytes < 10_000) {
+      $parcmd = "$cmd < \Q$faa_name\E > \Q$bls_name\E 2> \Q$err_name\E";
+    }
+    else {
+      my $bsize = max(10_000, int($faa_bytes / $cpus / 4));
+      my $paropts = " -j $cpus --halt soon,fail=1";
+      $parcmd =
+        "${PARALLELCMD}$paropts --pipepart -a \Q$faa_name\E --block $bsize --recstart '>'".
+        " $cmd > \Q$bls_name\E 2> \Q$err_name\E";
+    }
     msg("Running: $parcmd");
     if (system($parcmd) != 0) {
       if (open my $efh, '<', $err_name) {
