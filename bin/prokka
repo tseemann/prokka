@@ -926,8 +926,10 @@ if ($tools{signalp}->{HAVE}) {
             elsif ($x[1] =~ m/^TAT/) { $tpprob = $x[3] }
             elsif ($x[1] =~ m/^LIPO/) { $tpprob = $x[4] }
             my $type = "$x[1] (Probability: $tpprob)";
-            my ($cleave1, $cleave2) = ($1, $2) if $x[8] =~ m/(\d+)-(\d+)\./;
-            my $cleaveseq = $1 if $x[9] =~ m/(\w+-\w+)\./;
+            my ($cleave1, $cleave2) = ($x[8] =~ m/(\d+)-(\d+)\./);
+            next unless defined $cleave1;
+            my ($cleaveseq) = ($x[9] =~ m/(\w+-\w+)\./);
+            $cleaveseq //= '';
             my $clprob = $x[11];
             my $start = $parent->strand > 0 ? $parent->start : $parent->end;
             # need to convert to DNA coordinates
