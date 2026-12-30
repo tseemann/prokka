@@ -1281,8 +1281,9 @@ for my $sid (@seq) {
         -strand     => $f->strand,
         -source_tag => $EXE,
         -tag        => { 
-           'locus_tag' => $ID, 
-           'ID'        => $gene_id, # Add suffix to ID for GFF output
+           'locus_tag'    => $ID, 
+           'ID'           => $gene_id, # Add suffix to ID for GFF output
+           'gene_biotype' => ($f->primary_tag eq 'CDS' ? 'protein_coding' : $f->primary_tag),
          },
       );
       # Make a Parent tag from the CDS to the gene
@@ -1371,6 +1372,7 @@ for my $sid (@seq) {
     print {$tbl_fh} "$L\t$R\t",$f->primary_tag,"\n";
     for my $tag ($f->get_all_tags) {
       next if $tag =~ m/^[A-Z]/ and $tag !~ m/EC_number/i; # remove GFF specific tags (start with uppercase letter)
+      next if $tag eq 'gene_biotype'; # GFF3-only qualifier, not valid in NCBI .tbl
       for my $value ($f->get_tag_values($tag)) {
         print {$tbl_fh} "\t\t\t$tag\t$value\n";
       }
