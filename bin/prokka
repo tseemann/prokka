@@ -1887,7 +1887,7 @@ sub usage {
   foreach (@Options) {
     if (ref) {
       my $def = defined($_->{DEFAULT}) ? " (default '$_->{DEFAULT}')" : "";
-      $def = ($def ? ' (default OFF)' : '(default ON)') if $_->{OPT} =~ m/!$/;
+      $def = ($_->{DEFAULT} ? ' (default ON)' : ' (default OFF)') if $_->{OPT} =~ m/!$/;
       my $opt = $_->{OPT};
       $opt =~ s/!$//; 
       $opt =~ s/=s$/ [X]/; 
