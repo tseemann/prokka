@@ -1742,9 +1742,14 @@ sub setup_db {
   }
 
   check_tool('cmpress');
-  for my $cm (<$dbdir/cm/{Viruses,Bacteria,Archaea}>) {
-    msg("Pressing CM database: $cm");    
-    runcmd("cmpress \Q$cm\E");
+  if ($tools{'cmpress'}->{HAVE}) {
+    for my $cm (<$dbdir/cm/{Viruses,Bacteria,Archaea}>) {
+      msg("Pressing CM database: $cm");
+      runcmd("cmpress \Q$cm\E");
+    }
+  }
+  else {
+    msg("Skipping CM database pressing as 'cmpress' is not installed.");
   }
   
   list_db();
