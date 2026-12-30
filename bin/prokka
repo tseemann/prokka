@@ -253,7 +253,7 @@ my(@Options, $quiet, $debug, $kingdom, $fast, $force, $outdir, $prefix, $cpus, $
              $gcode, $gram, $gffver, $locustag, $increment, $mincontiglen, $evalue, $coverage,
              $genus, $species, $strain, $plasmid, $prodigaltf,
              $usegenus, $proteins, $hmms, $centre, $scaffolds,
-             $rfam, $norrna, $notrna, $rnammer, $rawproduct, $noanno, $accver,
+             $rfam, $norrna, $notrna, $rnammer, $rawproduct, $noanno, $nogbk, $accver,
 	     $metagenome, $compliant, $listdb, $citation);
 
 $dbdir = $ENV{'PROKKA_DBDIR'} || abs_path("$FindBin::RealBin/../db");
@@ -402,6 +402,7 @@ msg("Command: @CMDLINE");
 # . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 # now check the tools and make the adjustments
 
+delete $tools{'tbl2asn'} if $nogbk;
 check_all_tools();
 
 if ($rnammer and $tools{'rnammer'}->{HAVE}) {
@@ -1441,35 +1442,40 @@ close $txtFh;
 # BUT: -A xxx has a bug where it uses xxx as the LOCUS (contig) ID for 1st contig
 # SO: *sigh*
 
-my $tbl2asn_opt = @seq > 10_000 ? '-M b' : '-M n';  # Issue 93 - big assemblies
-
-msg("Generating Genbank and Sequin files");
-#runcmd("tbl2asn -a s -q F -A $prefix -N 1 -y 'Annotated using $EXE $VERSION from $URL' -Z $outdir/$prefix.err -M n -V b -i $outdir/$prefix.fsa -f $outdir/$prefix.tbl 2> /dev/null");
-#runcmd("tbl2asn -V b -a s -A $prefix -N 1 -y 'Annotated using $EXE $VERSION from $URL' -Z $outdir/$prefix.err -i $outdir/$prefix.fsa");
-#runcmd("tbl2asn -V b -a s -N 1 -y 'Annotated using $EXE $VERSION from $URL' -Z $outdir/$prefix.err -i $outdir/$prefix.fsa 2> /dev/null");
-runcmd(
-  "LC_ALL=C tbl2asn -V b -a r10k -l paired-ends $tbl2asn_opt -N $accver -y 'Annotated using $EXE $VERSION from $URL'".
-  " -Z \Q$outdir/$prefix.err\E -i \Q$outdir/$prefix.fsa\E 2> /dev/null"
-);
-delfile("$outdir/errorsummary.val");
-delfile( map { "$outdir/$prefix.$_" } qw(dr fixedproducts ecn val) );
-
-msg("Repairing broken .GBK output that tbl2asn produces...");
-open my $gbf_in,  '<', "$outdir/$prefix.gbf" or err("Can't open $outdir/$prefix.gbf");
-open my $gbk_out, '>', "$outdir/$prefix.gbk" or err("Can't open $outdir/$prefix.gbk");
-my $seq_idx = 0;
-while (my $line = <$gbf_in>) {
-  $line =~ s/COORDINATES: profile/COORDINATES:profile/;
-  if ($line =~ m/^LOCUS\s+/ && $seq_idx < @seq) {
-    my $id  = $seq[$seq_idx++];
-    my $len = $seq{$id}{DNA}->length;
-    $line =~ s/^(LOCUS\s+\Q$id\E)($len\s+bp)/$1 $2/;
-  }
-  print {$gbk_out} $line;
+if ($nogbk) {
+  msg("Option --nogbk enabled, skipping tbl2asn (.gbk/.sqn/.err generation)");
 }
-close $gbf_in;
-close $gbk_out;
-delfile("$outdir/$prefix.gbf");
+else {
+  my $tbl2asn_opt = @seq > 10_000 ? '-M b' : '-M n';  # Issue 93 - big assemblies
+
+  msg("Generating Genbank and Sequin files");
+  #runcmd("tbl2asn -a s -q F -A $prefix -N 1 -y 'Annotated using $EXE $VERSION from $URL' -Z $outdir/$prefix.err -M n -V b -i $outdir/$prefix.fsa -f $outdir/$prefix.tbl 2> /dev/null");
+  #runcmd("tbl2asn -V b -a s -A $prefix -N 1 -y 'Annotated using $EXE $VERSION from $URL' -Z $outdir/$prefix.err -i $outdir/$prefix.fsa");
+  #runcmd("tbl2asn -V b -a s -N 1 -y 'Annotated using $EXE $VERSION from $URL' -Z $outdir/$prefix.err -i $outdir/$prefix.fsa 2> /dev/null");
+  runcmd(
+    "LC_ALL=C tbl2asn -V b -a r10k -l paired-ends $tbl2asn_opt -N $accver -y 'Annotated using $EXE $VERSION from $URL'".
+    " -Z \Q$outdir/$prefix.err\E -i \Q$outdir/$prefix.fsa\E 2> /dev/null"
+  );
+  delfile("$outdir/errorsummary.val");
+  delfile( map { "$outdir/$prefix.$_" } qw(dr fixedproducts ecn val) );
+
+  msg("Repairing broken .GBK output that tbl2asn produces...");
+  open my $gbf_in,  '<', "$outdir/$prefix.gbf" or err("Can't open $outdir/$prefix.gbf");
+  open my $gbk_out, '>', "$outdir/$prefix.gbk" or err("Can't open $outdir/$prefix.gbk");
+  my $seq_idx = 0;
+  while (my $line = <$gbf_in>) {
+    $line =~ s/COORDINATES: profile/COORDINATES:profile/;
+    if ($line =~ m/^LOCUS\s+/ && $seq_idx < @seq) {
+      my $id  = $seq[$seq_idx++];
+      my $len = $seq{$id}{DNA}->length;
+      $line =~ s/^(LOCUS\s+\Q$id\E)($len\s+bp)/$1 $2/;
+    }
+    print {$gbk_out} $line;
+  }
+  close $gbf_in;
+  close $gbk_out;
+  delfile("$outdir/$prefix.gbf");
+}
 
 # . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 # Some final log output
@@ -1796,6 +1802,7 @@ sub setOptions {
     {OPT=>"compliant!",  VAR=>\$compliant, DEFAULT=>0, DESC=>"Force Genbank/ENA/DDBJ compliance: --addgenes --mincontiglen 200 --centre XXX"},
     {OPT=>"centre=s",  VAR=>\$centre, DEFAULT=>'', DESC=>"Sequencing centre ID."},
     {OPT=>"accver=i",  VAR=>\$accver, DEFAULT=>1, DESC=>"Version to put in Genbank file"},
+    {OPT=>"nogbk!",  VAR=>\$nogbk, DEFAULT=>0, DESC=>"Skip tbl2asn (.gbk/.sqn/.err generation)"},
 #    {OPT=>"scaffolds!",  VAR=>\$scaffolds, DEFAULT=>0, DESC=>"Break scaffoldings into contigs and create .AGP file"},
     'Organism details:',
     {OPT=>"genus=s",  VAR=>\$genus, DEFAULT=>'Genus', DESC=>"Genus name"},
