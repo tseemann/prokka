@@ -437,6 +437,10 @@ while (my $seq = $fin->next_seq) {
     next;
   }
   $ncontig++;
+  if ($id eq '0') {
+    msg("Changing illegal contig ID '0' to 'contig0'");
+    $id = 'contig0';
+  }
   if ($id =~ m/\|/) {
     msg("Changing illegal '|' to '_' in sequence name: $id");
     $id =~ s/\|/_/g;
