@@ -676,7 +676,7 @@ if ($rfam) {
         }
       );
       $num_ncrna++;    
-      msg("$num_ncrna ncRNA $x[0] $sid $x[7]..$x[8]");
+      msg("$num_ncrna ncRNA $x[1] $sid $x[9]..$x[10]");
     } 
     msg("Found $num_ncrna ncRNAs.");
   }
