@@ -1893,7 +1893,7 @@ sub usage {
       $opt =~ s/=s$/ [X]/; 
       $opt =~ s/=i$/ [N]/;
       $opt =~ s/=f$/ [n.n]/;
-      printf STDERR "  --%-16s %s%s\n", $opt, $_->{DESC}, $def;
+      printf "  --%-16s %s%s\n", $opt, $_->{DESC}, $def;
     }
     else {
       print "$_\n"; # Subheadings in the help output
