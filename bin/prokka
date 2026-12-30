@@ -1147,10 +1147,22 @@ else {
     my $paropts = $cpus > 0 ? " -j $cpus" : "";
 
     my $bls_name = "$outdir/$outname.".$db->{FMT};
-    runcmd(
+    my $err_name = "$outdir/$outname.err";
+    my $parcmd =
       "cat \Q$faa_name\E | ${PARALLELCMD}$paropts --block $bsize --recstart '>' --pipe". 
-      " $cmd > \Q$bls_name\E 2> /dev/null" 
-    ); 
+      " $cmd > \Q$bls_name\E 2> \Q$err_name\E";
+    msg("Running: $parcmd");
+    if (system($parcmd) != 0) {
+      if (open my $efh, '<', $err_name) {
+        while (my $eline = <$efh>) {
+          chomp $eline;
+          msg("STDERR: $eline") if length($eline);
+        }
+        close $efh;
+      }
+      err("Could not run command:", $parcmd);
+    }
+    delfile($err_name);
 
     my $num_cleaned=0;
     my $bls = Bio::SearchIO->new(-file=>$bls_name, -format=>$db->{FMT}, -version=>$db->{VERSION});
