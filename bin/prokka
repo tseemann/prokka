@@ -388,7 +388,7 @@ else {
 msg("Using filename prefix: $prefix.XXX");
 # canonical names
 $genus = ucfirst(lc($genus)) if $genus;
-$species = lc($species) if $strain;
+$species = lc($species) if $species;
 
 msg("Setting HMMER_NCPU=1");
 $ENV{HMMER_NCPU} = 1;
