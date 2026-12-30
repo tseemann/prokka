@@ -98,7 +98,7 @@ my $dest = 'HAMAP.hmm';
 print STDERR "Combining into $dest.ascii\n";
 system("cat $dir/*.hmm > $dest.ascii");
 print STDERR "Converting to binary $dest\n";
-system("hmmconvert -b $dest.ascii > $dest.hmm");
+system("hmmconvert -b $dest.ascii > $dest");
 
 print STDERR "Done.\n";
 
