@@ -15,13 +15,14 @@ CP := cp -vf
 
 .PHONY: install all
 
-ALL := AMR sprot_b sprot_v sprot_a HAMAP.hmm.gz
+ALL := AMR IS sprot_b sprot_v sprot_a HAMAP.hmm.gz
 
 all: $(ALL)
 
 install : $(ALL)
 	$(CP) HAMAP.hmm.gz $(DIR_HMM)/
 	$(CP) AMR $(DIR_B)/
+	$(CP) IS $(DIR_B)/
 	$(CP) sprot_b $(DIR_B)/sprot
 	$(CP) sprot_a $(DIR_A)/sprot
 	$(CP) sprot_v $(DIR_V)/sprot
@@ -47,6 +48,15 @@ AMR: AMRProt.fa
 
 AMRProt.fa :
 	wget https://ftp.ncbi.nlm.nih.gov/pathogen/Antimicrobial_resistance/AMRFinderPlus/database/latest/AMRProt.fa
+
+IS : IS.csv IS.faa
+	./ISfinder-to-IS.pl IS.csv IS.faa $(DIR_B)/IS > $@
+
+IS.csv :
+	wget https://raw.githubusercontent.com/thanhleviet/ISfinder-sequences/master/IS.csv
+
+IS.faa :
+	wget https://raw.githubusercontent.com/thanhleviet/ISfinder-sequences/master/IS.faa
 
 sprot_b : uniprot_sprot_bacteria.dat.gz
 	 zcat $< | $(UNIPROT) | $(RMDUP) > $@
