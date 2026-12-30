@@ -112,8 +112,8 @@ singularity exec prokka.sif prokka -h
 # Check to see if anything went really wrong
 % less mydir/EHEC_06072012.err
 
-# Add final details using Sequin
-% sequin mydir/EHEC_06072012.sqn
+# Submit the .sqn file via NCBI Submission Portal (or edit in Genome Workbench; Sequin was retired by NCBI)
+% ls mydir/EHEC_06072012.sqn
 ```
 
 ### NCBI Genbank submitter
@@ -124,8 +124,8 @@ singularity exec prokka.sif prokka -h
 # Check to see if anything went really wrong
 % less PRJNA123456/EHEC-Chr1.err
 
-# Add final details using Sequin
-% sequin PRJNA123456/EHEC-Chr1.sqn
+# Submit the .sqn file via NCBI Submission Portal (or edit in Genome Workbench; Sequin was retired by NCBI)
+% ls PRJNA123456/EHEC-Chr1.sqn
 ```
 
 ### European Nucleotide Archive (ENA) submitter
