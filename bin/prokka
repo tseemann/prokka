@@ -1433,7 +1433,20 @@ delfile("$outdir/errorsummary.val");
 delfile( map { "$outdir/$prefix.$_" } qw(dr fixedproducts ecn val) );
 
 msg("Repairing broken .GBK output that tbl2asn produces...");
-runcmd("sed 's/COORDINATES: profile/COORDINATES:profile/' < \Q$outdir/$prefix.gbf\E > \Q$outdir/$prefix.gbk\E");
+open my $gbf_in,  '<', "$outdir/$prefix.gbf" or err("Can't open $outdir/$prefix.gbf");
+open my $gbk_out, '>', "$outdir/$prefix.gbk" or err("Can't open $outdir/$prefix.gbk");
+my $seq_idx = 0;
+while (my $line = <$gbf_in>) {
+  $line =~ s/COORDINATES: profile/COORDINATES:profile/;
+  if ($line =~ m/^LOCUS\s+/ && $seq_idx < @seq) {
+    my $id  = $seq[$seq_idx++];
+    my $len = $seq{$id}{DNA}->length;
+    $line =~ s/^(LOCUS\s+\Q$id\E)($len\s+bp)/$1 $2/;
+  }
+  print {$gbk_out} $line;
+}
+close $gbf_in;
+close $gbk_out;
 delfile("$outdir/$prefix.gbf");
 
 # . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
