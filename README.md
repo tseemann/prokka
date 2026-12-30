@@ -286,10 +286,10 @@ sensitive HMM databases are searched using HMMER3.
 The three core databases, applied in order, are:
 
 1. [ISfinder](https://isfinder.biotoul.fr/):
-Only the transposase (protein) sequences; the whole transposon is not annotated.
+Only the transposase (protein) sequences; the whole transposon is not annotated. Uses fixed thresholds (`e-value <= 1e-30`, `coverage >= 90%`) independent of `--evalue`/`--coverage`.
 
 2. [NCBI Bacterial Antimicrobial Resistance Reference Gene Database](https://www.ncbi.nlm.nih.gov/bioproject/313047):
-Antimicrobial resistance genes curated by NCBI.
+Antimicrobial resistance genes curated by NCBI. Uses fixed thresholds (`e-value <= 1e-300`, `coverage >= 90%`) independent of `--evalue`/`--coverage` to require near-exact allele matches.
 
 3. [UniProtKB (SwissProt)](https://www.uniprot.org/uniprot/?query=reviewed:yes): 
 For each `--kingdom` we include curated proteins with evidence that
