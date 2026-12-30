@@ -1596,7 +1596,7 @@ sub find_exe {
   my($bin) = shift;
   for my $dir (File::Spec->path) {
     my $exe = File::Spec->catfile($dir, $bin);
-    return $exe if -x $exe; 
+    return $exe if -x $exe && !-d $exe;
   }
   return;
 }
