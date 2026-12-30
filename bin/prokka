@@ -90,8 +90,8 @@ my $BIDEC = '(\d+\.\d+)';  # pattern of NN.NN for versions that can be compared
 
 my %tools = (
   'parallel' => {
-    GETVER  => "parallel --version | grep -E 'parallel 2[0-9]{7}\$'",
-    REGEXP  => qr/parallel (\d+)/,
+    GETVER  => "parallel --minversion 20130422 2>/dev/null",
+    REGEXP  => qr/^(\d+)/,
     MINVER  => "20130422",
     NEEDED  => 1,
   },
