@@ -1181,6 +1181,7 @@ else {
       $cds{$pid}->add_tag_value('db_xref', "COG:$COG") if $COG;  # GFF3/TSV only
       # only add /inference if this DB has a proper SRC to attribute to
       $cds{$pid}->add_tag_value('inference', $db->{SRC}.$hit->name) if $db->{SRC};
+      $cds{$pid}->score($hit->significance) if defined $hit->significance;
     }
     msg("Cleaned $num_cleaned /product names") if $num_cleaned > 0;
     delfile($faa_name, $bls_name);
