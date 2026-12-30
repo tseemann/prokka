@@ -1062,7 +1062,8 @@ if ($hmms) {
 }
 
 # if user supplies a trusted set of proteins, we try these first!
-if (-r $proteins) {
+if ($proteins) {
+  -r $proteins or err("Cannot read --proteins file: $proteins");
   msg("Preparing user-supplied primary BLAST annotation source: $proteins");
   my $faa_file = $proteins;
   my $format = Bio::Tools::GuessSeqFormat->new(-file=>$proteins)->guess
