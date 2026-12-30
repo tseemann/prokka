@@ -1,16 +1,11 @@
-RF00008	Gene; ribozyme;	Hammerhead ribozyme (type III)
 RF00010	Gene; ribozyme;	Bacterial RNase P class A
 RF00011	Gene; ribozyme;	Bacterial RNase P class B
-RF00012	Gene; snRNA; snoRNA; CD-box;	Small nucleolar RNA U3
 RF00013	Gene;	6S / SsrS RNA
 RF00014	Gene; sRNA;	DsrA RNA
-RF00017	Gene;	Metazoan signal recognition particle RNA
 RF00018	Gene; sRNA;	CsrB/RsmB RNA family
 RF00021	Gene; sRNA;	Spot 42 RNA
 RF00022	Gene;	GcvB RNA
-RF00028	Intron;	Group I catalytic intron
 RF00029	Intron;	Group II catalytic intron
-RF00032	Cis-reg;	Histone 3' UTR stem-loop
 RF00033	Gene; antisense;	MicF RNA
 RF00034	Gene; sRNA;	RprA RNA
 RF00035	Gene; sRNA;	OxyS RNA
@@ -19,24 +14,20 @@ RF00039	Gene; antisense;	DicF RNA
 RF00040	Cis-reg;	RNase E 5' UTR element
 RF00042	Gene; antisense;	CopA-like RNA
 RF00043	Gene; antisense;	R1162-like plasmid antisense RNA
-RF00049	Gene; snRNA; snoRNA; CD-box;	Small nucleolar RNA SNORD36
-RF00050	Cis-reg; riboswitch;	FMN riboswitch (RFN element)
+RF00050	Cis-reg; riboswitch;	FMN riboswitch aptamer (RFN element)
 RF00057	Gene; sRNA;	RyhB RNA
-RF00059	Cis-reg; riboswitch;	TPP riboswitch (THI element)
-RF00066	Gene; snRNA;	U7 small nuclear RNA
+RF00059	Cis-reg; riboswitch;	TPP riboswitch aptamer (THI element)
 RF00077	Gene; sRNA;	SraB RNA
 RF00078	Gene; sRNA;	MicA sRNA
 RF00079	Gene; sRNA;	OmrA-B family
-RF00080	Cis-reg; riboswitch;	yybP-ykoY manganese riboswitch
+RF00080	Cis-reg; riboswitch;	Manganese Mn2+ riboswitch aptamer (yybP-ykoY)
 RF00081	Gene; sRNA;	ArcZ RNA
 RF00082	Gene; sRNA;	SraG RNA
 RF00083	Gene; sRNA;	GlmZ RNA activator of glmS mRNA
 RF00084	Gene; sRNA;	CsrC RNA family
 RF00101	Gene; sRNA;	SraC/RyeA RNA
-RF00104	Gene; miRNA;	mir-10 microRNA precursor family
 RF00106	Gene; antisense;	RNAI
 RF00107	Gene;	FinP
-RF00109	Cis-reg;	Vimentin 3' UTR protein-binding region
 RF00110	Gene; sRNA;	RybB RNA
 RF00111	Gene; sRNA;	SdsR_RyeB RNA
 RF00112	Gene; sRNA;	CyaR/Rye RNA
@@ -55,53 +46,41 @@ RF00126	Gene; sRNA;	ryfA RNA
 RF00127	Gene; sRNA;	t44 RNA
 RF00128	Gene; sRNA;	Glm Y RNA activator of glmS mRNA
 RF00140	Cis-reg;	Alpha operon ribosome binding site
-RF00162	Cis-reg; riboswitch;	SAM riboswitch (S box leader)
+RF00162	Cis-reg; riboswitch;	SAM riboswitch aptamer (S box leader)
 RF00166	Gene; sRNA;	PrrB/RsmZ RNA family
-RF00167	Cis-reg; riboswitch;	Purine riboswitch
-RF00168	Cis-reg; riboswitch;	Lysine riboswitch
+RF00167	Cis-reg; riboswitch;	Purine riboswitch aptamer
+RF00168	Cis-reg; riboswitch;	Lysine riboswitch aptamer
 RF00169	Gene;	Bacterial small signal recognition particle RNA
-RF00170	Gene;	Retron msr RNA
-RF00174	Cis-reg; riboswitch;	Cobalamin riboswitch
+RF00170	Gene; RT-template;	Retron msr RNA
+RF00174	Cis-reg; riboswitch;	Cobalamin riboswitch aptamer
 RF00195	Gene; sRNA;	RsmY RNA family
-RF00199	Gene;	SL2 RNA
-RF00207	Cis-reg;	K10 transport/localisation element (TLS)
-RF00210	Cis-reg; IRES;	Aphthovirus internal ribosome entry site (IRES)
 RF00230	Cis-reg; leader;	T-box leader
-RF00234	Cis-reg; riboswitch;	glmS glucosamine-6-phosphate activated ribozyme
+RF00234	Cis-reg; riboswitch;	glmS glucosamine-6-phosphate activated ribozyme aptamer
 RF00235	Gene;	Plasmid RNAIII
 RF00236	Gene; antisense;	ctRNA
 RF00238	Gene; antisense;	ctRNA
 RF00240	Gene; antisense;	RNA-OUT
-RF00241	Gene; miRNA;	mir-8/mir-141/mir-200 microRNA precursor family
 RF00242	Gene; antisense;	ctRNA
 RF00243	Cis-reg;	traJ 5' UTR
-RF00250	Gene; miRNA;	Trans-activation response element (TAR)
-RF00262	Gene; antisense;	sar RNA
 RF00368	Gene; sRNA;	sroB RNA
 RF00369	Gene; sRNA;	sroC RNA
 RF00370	Gene; sRNA;	sroD RNA
 RF00371	Gene; sRNA;	sroE RNA
 RF00372	Gene; sRNA;	sroH RNA
-RF00373	Gene; ribozyme;	Archaeal RNase P
-RF00375	Cis-reg;	HIV primer binding site (PBS)
 RF00378	Gene; sRNA;	Qrr RNA
-RF00379	Cis-reg; riboswitch;	ydaO/yuaA leader
-RF00380	Cis-reg; riboswitch;	ykoK leader
+RF00379	Cis-reg; riboswitch;	c-di-AMP riboswitch aptamer (ydaO/yuaA leader)
+RF00380	Cis-reg; riboswitch;	M-box riboswitch aptamer (ykoK leader)
 RF00382	Cis-reg; frameshift_element;	DnaX ribosomal frameshifting element
 RF00383	Cis-reg; frameshift_element;	Insertion sequence IS1222 ribosomal frameshifting element
 RF00388	Gene; antisense;	Anti-Q RNA
 RF00391	Cis-reg;	RtT RNA
-RF00392	Gene; snRNA; snoRNA; HACA-box;	Small nucleolar RNA SNORA5
-RF00397	Gene; snRNA; snoRNA; HACA-box;	Small nucleolar RNA SNORA14
 RF00435	Cis-reg; thermoregulator;	Repression of heat shock gene expression (ROSE) element
-RF00442	Cis-reg; riboswitch;	Guanidine-I riboswitch
+RF00442	Cis-reg; riboswitch;	Guanidine-I riboswitch aptamer
 RF00444	Gene; sRNA;	PrrF RNA
-RF00456	Gene; miRNA;	mir-34 microRNA precursor family
-RF00485	Cis-reg;	Potassium channel RNA editing signal
 RF00489	Gene; antisense;	ctRNA
 RF00490	Cis-reg;	S-element
 RF00503	Gene;	RNAIII
-RF00504	Cis-reg; riboswitch;	Glycine riboswitch
+RF00504	Cis-reg; riboswitch;	Glycine riboswitch aptamer
 RF00505	Gene; sRNA;	RydC RNA
 RF00506	Cis-reg; leader;	Threonine operon leader
 RF00512	Cis-reg; leader;	Leucine operon leader
@@ -113,9 +92,8 @@ RF00517	Cis-reg; leader;	serC leader
 RF00518	Cis-reg; leader;	speF leader
 RF00519	Gene; sRNA;	Makes More Granules Regulator RNA (mmgR)
 RF00520	Cis-reg; leader;	ybhL leader
-RF00521	Cis-reg; riboswitch;	SAM riboswitch (alpha-proteobacteria)
-RF00522	Cis-reg; riboswitch;	PreQ1 riboswitch
-RF00523	Cis-reg;	Prion pseudoknot
+RF00521	Cis-reg; riboswitch;	Alpha-proteobacteria SAM riboswitch aptamer
+RF00522	Cis-reg; riboswitch;	PreQ1 (pre queuosine) riboswitch aptamer
 RF00534	Gene; antisense;	SgrS RNA
 RF00552	Cis-reg;	rncO
 RF00555	Cis-reg; leader;	Ribosomal protein L13 leader
@@ -123,61 +101,33 @@ RF00556	Cis-reg; leader;	Ribosomal protein L19 leader
 RF00557	Cis-reg; leader;	Ribosomal protein L10 leader
 RF00558	Cis-reg; leader;	Ribosomal protein L20 leader
 RF00559	Cis-reg; leader;	Ribosomal protein L21 leader
-RF00560	Gene; snRNA; snoRNA; HACA-box;	Small nucleolar RNA SNORA17
-RF00598	Gene; snRNA; snoRNA; HACA-box;	Small nucleolar RNA SNORA76
 RF00615	Gene; sRNA;	Listeria Hfq binding LhrA
 RF00616	Gene; sRNA;	Listeria LhrC
 RF00623	Gene;	Pseudomonas sRNA P1
 RF00624	Gene;	Pseudomonas sRNA P9
 RF00625	Gene;	Pseudomonas sRNA P11
 RF00627	Gene;	Pseudomonas sRNA P15
+RF00628	Gene; sRNA;	RgsA sRNA
 RF00629	Gene;	Pseudomonas sRNA P24
 RF00630	Gene;	Pseudomonas sRNA P26
 RF00632	Cis-reg;	sxy 5' UTR element
-RF00634	Cis-reg; riboswitch;	S-adenosyl methionine (SAM) riboswitch,
-RF00655	Gene; miRNA;	microRNA mir-28
-RF00660	Gene; miRNA;	microRNA mir-214
-RF00722	Gene; miRNA;	microRNA mir-451
-RF00782	Gene; miRNA;	microRNA MIR480
-RF00804	Gene; miRNA;	microRNA mir-240
-RF00824	Gene; miRNA;	microRNA mir-50
-RF00828	Gene; miRNA;	microRNA mir-75
-RF00843	Gene; miRNA;	microRNA mir-228
-RF00845	Gene; miRNA;	microRNA MIR158
-RF00846	Gene; miRNA;	microRNA mir-64
-RF00848	Gene; miRNA;	microRNA mir-61
-RF00857	Gene; miRNA;	microRNA mir-233
-RF00882	Gene; miRNA;	microRNA MIR811
-RF00892	Gene; miRNA;	microRNA mir-551
-RF00898	Gene; miRNA;	microRNA mir-242
-RF01016	Gene; miRNA;	microRNA mir-584
-RF01031	Gene; miRNA;	microRNA mir-639
-RF01051	Cis-reg;	Cyclic di-GMP-I riboswitch
+RF00634	Cis-reg; riboswitch;	SAM (S-adenosyl methionine) riboswitch aptamer
+RF01051	Cis-reg; riboswitch;	c-di-GMP-I riboswitch aptamer
 RF01053	Gene;	Deinococcus radiodurans Y RNA
-RF01054	Cis-reg; riboswitch;	preQ1-II (pre queuosine) riboswitch
-RF01055	Cis-reg; riboswitch;	Moco (molybdenum cofactor) riboswitch
-RF01056	Cis-reg; riboswitch;	Magnesium Sensor
-RF01057	Cis-reg; riboswitch;	S-adenosyl-L-homocysteine riboswitch
-RF01059	Gene; miRNA;	microRNA mir-598
+RF01054	Cis-reg; riboswitch;	PreQ1-II (pre queuosine) riboswitch aptamer
+RF01055	Cis-reg; riboswitch;	Molybdenum/Tungsten riboswitch aptamer (Moco RNA motif)
+RF01056	Cis-reg; riboswitch;	Magnesium riboswitch aptamer (Magnesium responsive RNA element)
+RF01057	Cis-reg; riboswitch;	SAH (S-adenosyl-L-homocysteine) riboswitch aptamer
 RF01065	Cis-reg;	23S methyl RNA motif
 RF01066	Cis-reg;	6C RNA
 RF01067	Gene;	ATPC RNA motif
-RF01068	Cis-reg;	Guanidine-II riboswitch
+RF01068	Cis-reg; riboswitch;	Guanidine-II riboswitch aptamer (mini-ykkC)
 RF01069	Cis-reg;	purD RNA motif
 RF01070	Cis-reg;	SucA RNA motif
 RF01071	Gene;	Ornate Large Extremophilic RNA
-RF01072	Cis-reg;	Pseudoknot of upstream pseudoknot domain (UPD) of the 3'UTR
-RF01077	Cis-reg;	Pseudoknot of tRNA-like structure
-RF01083	Cis-reg;	Pseudoknot of upstream pseudoknot domain (UPD) of the 3'UTR
 RF01087	Cis-reg;	Pseudoknot of the regulatory region of the repZ gene
 RF01089	Cis-reg;	Pseudoknot of the regulatory region of the repBA gene
-RF01114	Cis-reg;	Pseudoknot of upstream pseudoknot domain (UPD) of the 3'UTR
 RF01116	Gene; sRNA;	Cyanobacterial functional RNA 1
-RF01131	Gene; snRNA; snoRNA; CD-box;	Small nucleolar RNA sR47
-RF01133	Gene; snRNA; snoRNA; CD-box;	Small nucleolar RNA sR3
-RF01197	Gene; snRNA; snoRNA; CD-box;	Small nucleolar RNA snR39
-RF01262	Gene; snRNA; snoRNA; HACA-box;	Small nucleolar RNA snR44
-RF01277	Gene; snRNA; snoRNA; CD-box;	Small nucleolar RNA U54
 RF01315	Gene; CRISPR;	CRISPR RNA direct repeat element
 RF01316	Gene; CRISPR;	CRISPR RNA direct repeat element
 RF01317	Gene; CRISPR;	CRISPR RNA direct repeat element
@@ -196,7 +146,6 @@ RF01333	Gene; CRISPR;	CRISPR RNA direct repeat element
 RF01334	Gene; CRISPR;	CRISPR RNA direct repeat element
 RF01335	Gene; CRISPR;	CRISPR RNA direct repeat element
 RF01336	Gene; CRISPR;	CRISPR RNA direct repeat element
-RF01339	Gene; CRISPR;	CRISPR RNA direct repeat element
 RF01340	Gene; CRISPR;	CRISPR RNA direct repeat element
 RF01341	Gene; CRISPR;	CRISPR RNA direct repeat element
 RF01342	Gene; CRISPR;	CRISPR RNA direct repeat element
@@ -225,8 +174,6 @@ RF01371	Gene; CRISPR;	CRISPR RNA direct repeat element
 RF01374	Gene; CRISPR;	CRISPR RNA direct repeat element
 RF01376	Gene; CRISPR;	CRISPR RNA direct repeat element
 RF01379	Gene; CRISPR;	CRISPR RNA direct repeat element
-RF01380	Cis-reg;	Human immunodeficiency virus type 1 major splice donor
-RF01383	Gene;	GRIK4 3 prime UTR element
 RF01384	Gene;	Invasion gene-associated RNA
 RF01385	Gene; sRNA;	isrA Hfq binding RNA
 RF01386	Gene; sRNA;	isrB Hfq binding RNA
@@ -284,7 +231,7 @@ RF01478	Gene; sRNA;	Listeria sRNA rli47
 RF01479	Gene; sRNA;	Listeria sRNA rli48
 RF01480	Cis-reg;	Listeria sRNA rli52
 RF01481	Cis-reg;	Listeria sRNA rli53
-RF01482	Cis-reg; riboswitch;	AdoCbl riboswitch
+RF01482	Cis-reg; riboswitch;	AdoCbl (Cobalamin/B12) riboswitch aptamer
 RF01483	Cis-reg;	Listeria sRNA rli56
 RF01484	Cis-reg;	Listeria sRNA rli59
 RF01485	Cis-reg;	Listeria sRNA rli61
@@ -298,8 +245,7 @@ RF01492	Gene; sRNA;	Listeria sRNA rli28
 RF01493	Gene; sRNA;	Listeria sRNA rli37
 RF01494	Gene; antisense;	Listeria sRNA rliD
 RF01497	Cis-reg;	ALIL pseudoknot
-RF01510	Cis-reg; riboswitch;	M. florum riboswitch
-RF01515	Gene; snRNA; snoRNA; CD-box;	A. fumigatus snoRNA Afu_514
+RF01510	Cis-reg; riboswitch;	2dG-I riboswitch aptamer (M. florum)
 RF01517	Cis-reg;	iscR stability element
 RF01519	Gene; sRNA;	Caulobacter sRNA CC0196
 RF01520	Gene; sRNA;	caulobacter sRNA CC0734
@@ -308,7 +254,6 @@ RF01527	Gene; sRNA;	Caulobacter sRNA CrfA
 RF01528	Gene; sRNA;	caulobacter sRNA CC3513
 RF01529	Gene; sRNA;	Cauldobacter sRNA CC3552
 RF01530	Gene; sRNA;	Caulobacter sRNA CC3664
-RF01656	Gene; sRNA;	Nematode sRNA ceN72-3_ceN74-2
 RF01665	Gene; sRNA;	Pseudomonas sRNA P13
 RF01668	Gene; sRNA;	Pseudomonas sRNA P10
 RF01669	Gene; sRNA;	Pseudomonas sRNA P14
@@ -330,11 +275,11 @@ RF01685	Gene; sRNA;	6S-Flavo RNA
 RF01686	Gene; sRNA;	Acido-1 RNA
 RF01687	Gene; sRNA;	Acido-Lenti-1 RNA
 RF01688	Cis-reg;	Actino-pnp RNA
-RF01689	Cis-reg; riboswitch;	AdoCbl variant RNA
+RF01689	Cis-reg; riboswitch;	AdoCbl-II (Cobalamin/B12) riboswitch aptamer
 RF01690	Gene; sRNA;	Bacillaceae-1 RNA
 RF01691	Gene; sRNA;	Bacillus-plasmid RNA
 RF01692	Cis-reg; leader;	Bacteroidete tryptophan peptide leader RNA
-RF01693	Gene; sRNA;	Bacteroidales-1 RNA
+RF01693	Gene; sRNA;	Bacteroidales-1 6S-Bacteroidales RNA suggested
 RF01694	Gene; sRNA;	Bacteroides-1 RNA
 RF01695	Gene; antisense;	C4 antisense RNA
 RF01696	Gene; sRNA;	Chlorobi-1 RNA
@@ -345,9 +290,8 @@ RF01700	Gene; sRNA;	Collinsella-1 RNA
 RF01701	Gene; sRNA;	Cyano-1 RNA
 RF01702	Gene; sRNA;	Cyano-2 RNA
 RF01703	Gene; sRNA;	Dictyoglomi-1 RNA
-RF01704	Cis-reg;	Downstream peptide RNA
+RF01704	Cis-reg; riboswitch;	Glutamine-II riboswitch aptamer
 RF01705	Gene; sRNA;	Flavo-1 RNA
-RF01706	Gene; sRNA;	Gut-1 RNA
 RF01707	Cis-reg;	JUMPstart RNA
 RF01708	Cis-reg;	L17 ribosomal protein downstream element
 RF01709	Cis-reg;	Lacto-rpoB RNA
@@ -357,26 +301,24 @@ RF01712	Gene; sRNA;	Methylobacterium-1 RNA
 RF01713	Cis-reg;	Moco-II RNA
 RF01715	Cis-reg;	Pedo-repair RNA
 RF01716	Cis-reg;	PhotoRC-I RNA
-RF01717	Cis-reg;	PhotoRC-II RNA
 RF01718	Gene; sRNA;	Polynucleobacter-1 RNA
 RF01719	Gene; sRNA;	Pseudomon-1/ErsA RNA
 RF01720	Cis-reg;	Pseudomon-Rho RNA
 RF01721	Cis-reg;	Pseudomon-groES RNA
 RF01723	Gene; sRNA;	Rhizobiales-2 RNA
 RF01724	Cis-reg;	SAM-Chlorobi RNA
-RF01725	Cis-reg; riboswitch;	SAM-I/IV variant riboswitch
-RF01726	Cis-reg;	SAM-II long loop
-RF01727	Cis-reg; riboswitch;	SAM/SAH riboswitch
+RF01725	Cis-reg; riboswitch;	SAM-I/IV (S-adenosyl methionine) riboswitch aptamer
+RF01726	Cis-reg; riboswitch;	SAM-II riboswitch aptamer (SAM-II long loop)
+RF01727	Cis-reg; riboswitch;	SAM/SAH riboswitch aptamer
 RF01728	Gene; sRNA;	STAXI RNA
-RF01729	Cis-reg;	Termite-flg RNA
 RF01731	Cis-reg;	TwoAYGGAY RNA
 RF01732	Gene; sRNA;	MarS sRNA
 RF01733	Cis-reg;	atoC RNA
-RF01734	Cis-reg; riboswitch;	Fluoride riboswitch
+RF01734	Cis-reg; riboswitch;	Fluoride riboswitch aptamer (crcB RNA motif)
 RF01735	Cis-reg;	epsC RNA
 RF01736	Cis-reg;	flg-Rhizobiales RNA
 RF01738	Cis-reg;	gabT RNA
-RF01739	Cis-reg; riboswitch;	Glutamine riboswitch
+RF01739	Cis-reg; riboswitch;	Glutamine riboswitch aptamer (glnA leader)
 RF01740	Cis-reg;	gyrA RNA
 RF01742	Gene; sRNA;	lactis-plasmid RNA
 RF01743	Cis-reg; leader;	leu/phe leader RNA from Lactococcus
@@ -386,7 +328,7 @@ RF01746	Cis-reg;	mraW RNA
 RF01747	Cis-reg;	msiK RNA
 RF01748	Cis-reg;	nuoG RNA
 RF01749	Cis-reg;	pan motif
-RF01750	Cis-reg; riboswitch;	ZMP/ZTP riboswitch
+RF01750	Cis-reg; riboswitch;	ZMP/ZTP riboswitch aptamer (pfl RNA motif)
 RF01752	Cis-reg;	psaA RNA
 RF01753	Cis-reg;	psbNH RNA
 RF01754	Cis-reg;	radC RNA
@@ -397,10 +339,10 @@ RF01758	Cis-reg;	sucA-II RNA
 RF01759	Cis-reg;	sucC RNA
 RF01760	Cis-reg;	traJ-II RNA
 RF01762	Gene; sRNA;	Whalefall-1 RNA
-RF01763	Cis-reg;	Guanidine-III riboswitch
-RF01764	Cis-reg;	yjdF RNA
+RF01763	Cis-reg; riboswitch;	Guanidine-III riboswitch aptamer (yKKC-III)
+RF01764	Cis-reg; riboswitch;	azaaromatic riboswitch aptamer (yjdF RNA)
 RF01766	Cis-reg; thermoregulator;	cspA thermoregulator
-RF01767	Cis-reg; riboswitch;	SMK box translational riboswitch
+RF01767	Cis-reg; riboswitch;	SAM-III riboswitch aptamer (SMK box)
 RF01769	Cis-reg; leader;	Enterobacteria greA leader
 RF01770	Cis-reg; leader;	Gammaprotebacteria rimP leader
 RF01771	Cis-reg; leader;	Enterobacteria rnk leader
@@ -415,7 +357,7 @@ RF01781	Gene; sRNA;	ASdes TB sRNA
 RF01782	Gene; antisense;	ASpks TB sRNA
 RF01783	Gene; sRNA;	Mycobacterium B11
 RF01784	Gene; sRNA;	bablM sRNA
-RF01786	Cis-reg; riboswitch;	Cyclic di-GMP-II riboswitch
+RF01786	Cis-reg; riboswitch;	Cyclic di-GMP-II riboswitch aptamer
 RF01791	Gene; sRNA;	F6 TB sRNA
 RF01793	Gene; sRNA;	ffh sRNA
 RF01794	Gene; antitoxin;	sok antitoxin (CssrC)
@@ -440,20 +382,15 @@ RF01820	Gene; sRNA;	RNA Staph. aureus E (RoxS)
 RF01821	Gene; sRNA;	RNA Staph. aureus H
 RF01822	Gene; sRNA;	RNA Staph. aureus A
 RF01823	Gene; sRNA;	rpsL sRNA
-RF01826	Cis-reg; riboswitch;	SAM-V riboswitch
+RF01826	Cis-reg; riboswitch;	SAM-V (S-adenosyl methionine) riboswitch aptamer
 RF01827	Gene; sRNA;	SAR11_0636 sRNA
 RF01828	Gene; sRNA;	Small pathogenicity island RNA D
 RF01830	Gene;	Salmonella enterica Typhi npcRNA 44
-RF01831	Cis-reg; riboswitch;	THF riboswitch
+RF01831	Cis-reg; riboswitch;	THF (Tetrahydrofolate) riboswitch aptamer
 RF01832	Cis-reg; thermoregulator;	Repression of heat shock gene expression (ROSE) element
-RF01836	Cis-reg; frameshift_element;	ribosomal frameshift site
 RF01842	Cis-reg; frameshift_element;	mycoplasma ribosomal frameshift element
 RF01843	Cis-reg; frameshift_element;	neiserria ribosomal frameshift element
-RF01846	Gene; snRNA; snoRNA; CD-box;	Fungal small nucleolar RNA U3
 RF01854	Gene;	Bacterial large signal recognition particle RNA
-RF01855	Gene;	Plant signal recognition particle RNA
-RF01856	Gene;	Protozoan signal recognition particle RNA
-RF01857	Gene;	Archaeal signal recognition particle RNA
 RF01858	Gene; sRNA;	RNA Staph. aureus F
 RF01859	Cis-reg; leader;	Phenylalanine leader peptide
 RF01867	Gene; sRNA;	caulobacter sRNA CC2171
@@ -463,7 +400,6 @@ RF01989	Cis-reg;	Selenocysteine insertion sequence 3
 RF01990	Cis-reg;	Selenocysteine insertion sequence 4
 RF01998	Intron;	Group II catalytic intron D1-D4-1
 RF01999	Intron;	Group II catalytic intron D1-D4-2
-RF02000	Gene; miRNA;	microRNA MIR1846
 RF02001	Intron;	Group II catalytic intron D1-D4-3
 RF02003	Intron;	Group II catalytic intron D1-D4-4
 RF02004	Intron;	Group II catalytic intron D1-D4-5
@@ -476,6 +412,7 @@ RF02032	Gene;	Giant, ornate, lake- and Lactobacillales-derived (GOLLD) RNA
 RF02033	Gene;	HNH endonuclease-associated RNA and ORF (HEARO) RNA
 RF02034	Gene;	IMES-1 RNA motif
 RF02035	Gene;	IMES-2 RNA motif
+RF02037	Gene;	IMES-4 RNA motif
 RF02048	Gene; sRNA;	Salmonella enterica conserved region STnc30
 RF02049	Gene; sRNA;	Salmonella enterica sRNA STnc460
 RF02050	Gene; sRNA;	Salmonella enterica sRNA STnc470
@@ -530,7 +467,6 @@ RF02230	Gene; sRNA;	Proteobacterial sRNA sX11
 RF02231	Gene; sRNA;	Xanthomonas sRNA sX12
 RF02232	Gene; sRNA;	Xanthomonadaceae sRNA sX13
 RF02233	Gene; sRNA;	Xanthomonas sRNA sX14/Xoo3
-RF02234	Gene; sRNA;	Xanthomonadaceae sRNA sX15
 RF02235	Gene; sRNA;	Xanthomonadaceae sRNA asX1
 RF02236	Gene; sRNA;	Xanthomonas sRNA asX2
 RF02237	Gene; sRNA;	Xanthomonas sRNA asX3
@@ -540,7 +476,6 @@ RF02240	Gene; sRNA;	Xanthomonadaceae sRNA Xoo1
 RF02241	Gene; sRNA;	Xanthomonadaceae sRNA Xoo2
 RF02242	Gene; sRNA;	Xanthomonadaceae sRNA Xoo5
 RF02243	Gene; sRNA;	Proteobacterial sRNA Xoo8
-RF02253	Cis-reg;	Iron response element II
 RF02268	Gene; sRNA;	MtlS RNA
 RF02269	Gene; sRNA;	Heliobacter pylori small RNA HPnc0580
 RF02270	Gene;	Neisseria sigma-E sRNA
@@ -555,7 +490,7 @@ RF02344	Gene; sRNA;	Alphaproteobacterial ar14
 RF02345	Gene; sRNA;	Alphaproteobacterial ar15
 RF02346	Gene; sRNA;	Alphaproteobacterial sRNA ar35
 RF02347	Gene; sRNA;	Alphaproteobacterial sRNA ar45
-RF02348	Gene;	Trans-activating crRNA
+RF02348	Gene; CRISPR;	Trans-activating crRNA
 RF02349	Gene; sRNA;	Proteobacterial sRNA psRNA2
 RF02350	Gene; sRNA;	Nitrosomonas sRNA psRNA6
 RF02351	Gene; sRNA;	Proteobacteria sRNA psRNA14
@@ -716,7 +651,6 @@ RF02593	Gene; sRNA;	Nitrogen stress-induced RNA 8
 RF02594	Gene; sRNA;	Nitrogen stress-induced RNA 9
 RF02596	Gene; sRNA;	Cyanobacteria heterocyst sRNA
 RF02597	Cis-reg; thermoregulator;	shuA/chuA 5' UTR thermoregulator
-RF02598	Gene;	Epstein-Barr virus stable intronic sequence RNA 2
 RF02599	Gene; sRNA;	Brucella sRNA CI408
 RF02600	Gene; sRNA;	Brucella sRNA CI27
 RF02601	Gene; sRNA;	Brucella sRNA CI337
@@ -787,13 +721,13 @@ RF02676	Gene; sRNA;	Enterohemorrhagic E. coli sRNA 41
 RF02677	Gene; sRNA;	Nitrogen stress-induced RNA 4
 RF02678	Gene; ribozyme;	Hatchet ribozyme
 RF02679	Gene; ribozyme;	Pistol ribozyme
-RF02680	Cis-reg; riboswitch;	PreQ1-III riboswitch
+RF02680	Cis-reg; riboswitch;	PreQ1-III (pre queuosine) riboswitch aptamer
 RF02681	Gene; ribozyme;	Twister_sister_ribozyme
 RF02682	Gene; ribozyme;	HDV ribozyme from F. prausnitzii
-RF02683	Cis-reg; riboswitch;	NiCo riboswitch
+RF02683	Cis-reg; riboswitch;	NiCo (Nickel/Cobalt) riboswitch aptamer
 RF02684	Gene; ribozyme;	Type-P5 twister ribozyme
 RF02685	Gene; ribozyme;	RAGATH-5 RNA
-RF02687	Gene; ribozyme;	RAGATH-8 RNA
+RF02687	Gene; sRNA;	RAGATH-8 RNA
 RF02688	Gene; ribozyme;	RAGATH-13 RNA
 RF02689	Cis-reg;	hilD 3'UTR
 RF02690	Gene; sRNA;	Burkholderia sRNA 1
@@ -806,6 +740,7 @@ RF02696	Gene; sRNA;	Teg49 sRNA
 RF02698	Cis-reg; thermoregulator;	Avalong 5' UTR thermometer
 RF02699	Cis-reg; thermoregulator;	Avashort 5' UTR thermometer
 RF02700	Cis-reg; thermoregulator;	HtrA 5' UTR thermometer
+RF02701	Gene; sRNA;	Photosynthesis regulatory RNA1
 RF02702	Gene; sRNA;	Anti GcvB sRNA
 RF02703	Gene; sRNA;	Anti stx2 sRNA
 RF02704	Cis-reg; thermoregulator;	LcrF intergenic thermometer
@@ -817,13 +752,18 @@ RF02731	Gene; sRNA;	Aggregatibacter sRNA JA03
 RF02732	Gene; sRNA;	Aggregatibacter sRNA JA04
 RF02733	Cis-reg; thermoregulator;	ToxT 5' UTR thermometer
 RF02734	Gene; sRNA;	Corynebacterium sRNA 105
+RF02735	Gene; antisense;	Saccharopolyspora sRNA 350
+RF02736	Gene; antisense;	Soft rot Enterobacteriaceae Rev 11 asRNA
 RF02737	Gene; antisense;	Soft rot Enterobacteriaceae Rev 13 asRNA
 RF02738	Gene; antisense;	Soft rot Enterobacteriaceae Rev 24 asRNA
 RF02739	Gene; sRNA;	Soft rot Enterobacteriaceae Rev 41 sRNA
+RF02740	Cis-reg;	Soft rot Enterobacteriaceae Fwd 6 3'UTR
+RF02741	Gene; antisense;	Soft rot Enterobacteriaceae Rev 44 asRNA
 RF02742	Gene; antisense;	Soft rot Enterobacteriaceae Rev 72 asRNA
 RF02743	Gene; antisense;	Saccharopolyspora sRNA 389
 RF02744	Cis-reg;	Soft rot Enterobacteriaceae Rev 39 5'UTR
 RF02745	Cis-reg;	Soft rot Enterobacteriaceae Rev 42 5'UTR
+RF02746	Gene; antisense;	antisense RNA of rseC mRNA
 RF02747	Gene; sRNA;	Francisella sRNA A
 RF02748	Gene; sRNA;	Francisella sRNA B
 RF02749	Gene; sRNA;	Wolbachia sRNA mel02
@@ -859,6 +799,8 @@ RF02778	Cis-reg; thermoregulator;	FdoG-1 5' UTR thermometer
 RF02779	Cis-reg; thermoregulator;	PepN 5' UTR thermometer
 RF02780	Cis-reg; thermoregulator;	PutA 5' UTR thermometer
 RF02781	Cis-reg; thermoregulator;	ManX 5' UTR thermometer
+RF02782	Cis-reg; thermoregulator;	CpoB/ybgF ICR thermometer
+RF02783	Cis-reg; thermoregulator;	IscS-1 ICR thermometer
 RF02784	Gene; sRNA;	Singlet oxygen resistance RNA X
 RF02790	Gene; sRNA;	sodF sRNA
 RF02791	Gene; sRNA;	Conserved CCUCCUCCC motif stress-induced RNA 1
@@ -907,6 +849,7 @@ RF02849	Gene; sRNA;	Yersinia sRNA 197
 RF02850	Gene; antisense;	Yersinia sRNA 276
 RF02851	Gene; antisense;	Yersinia sRNA 283
 RF02852	Gene; sRNA;	Yersinia sRNA 206
+RF02853	Gene; sRNA;	Yersinia sRNA 201
 RF02854	Gene; sRNA;	Yersinia sRNA 100
 RF02855	Gene; antisense;	Yersinia sRNA 251
 RF02856	Gene; sRNA;	Leptospira sRNA 30_292
@@ -938,7 +881,7 @@ RF02881	Gene; sRNA;	Mesorhizobail RNA 25
 RF02882	Gene; sRNA;	Mesorhizobail RNA 36
 RF02883	Gene; sRNA;	Burkholderia sRNA 2
 RF02884	Gene; sRNA;	Burkholderia sRNA 7
-RF02885	Cis-reg; riboswitch;	SAM-VI riboswitch
+RF02885	Cis-reg; riboswitch;	SAM-VI (S-adenosyl methionine) riboswitch aptamer
 RF02886	Gene; sRNA;	Mycobacterium sRNA 6715
 RF02887	Cis-reg; leader;	Salmonella mgtC leader RNA
 RF02888	Gene; sRNA;	Bacillus sRNA 1
@@ -959,8 +902,9 @@ RF02902	Gene; sRNA;	Aggregatibacter sRNA 22
 RF02903	Gene; antisense;	Aggregatibacter sRNA 96
 RF02904	Gene; sRNA;	Aggregatibacter sRNA 69
 RF02907	Cis-reg; leader;	patAB leader
+RF02908	Gene; antisense;	Listeria sRNA rli30
 RF02909	Gene; sRNA;	Listeria sRNA rli117
-RF02912	Cis-reg; riboswitch;	AAC AAD 5' leader riboswitch
+RF02912	Cis-reg;	putative aminoglycoside riboswitch / attI site
 RF02913	Cis-reg;	pemK RNA
 RF02914	Cis-reg;	DUF805b RNA
 RF02915	Cis-reg;	DUF3800-VI RNA
@@ -1002,7 +946,6 @@ RF02957	Gene; sRNA;	EFASI RNA
 RF02958	Gene; sRNA;	drum RNA
 RF02959	Cis-reg;	DUF3085 RNA
 RF02960	Cis-reg;	DUF2800 RNA
-RF02961	Gene; sRNA;	DUF3800-II RNA
 RF02962	Gene; sRNA;	DUF3800-III RNA
 RF02963	Gene; sRNA;	DUF3800-IV RNA
 RF02964	Gene; sRNA;	DUF3800-V RNA
@@ -1017,7 +960,7 @@ RF02973	Gene; sRNA;	Enterococcus-1 RNA
 RF02974	Cis-reg;	Fibro-purF RNA
 RF02975	Gene; sRNA;	DUF3800-XI RNA
 RF02976	Gene; sRNA;	Flavobacterium-1 RNA
-RF02977	Cis-reg;	folE RNA
+RF02977	Cis-reg;	THF-II riboswitch (folE RNA)
 RF02978	Cis-reg;	folP RNA
 RF02981	Cis-reg;	FTHFS RNA
 RF02982	Cis-reg;	gltS RNA
@@ -1028,6 +971,7 @@ RF02987	Gene; sRNA;	GA-cis RNA
 RF02988	Gene; sRNA;	GEBRO RNA
 RF02989	Gene; sRNA;	gntR-DTE RNA
 RF02990	Gene; sRNA;	gut-2 RNA
+RF02991	Cis-reg;	GP20-a RNA
 RF02992	Cis-reg;	hya RNA
 RF02993	Cis-reg;	ilvH RNA
 RF02994	Gene; sRNA;	IMPDH RNA
@@ -1041,20 +985,17 @@ RF03005	Cis-reg;	lysM-TM7 RNA
 RF03006	Gene; sRNA;	M23 RNA
 RF03007	Gene; sRNA;	Mahella-1 RNA
 RF03008	Cis-reg;	malK-II RNA
-RF03009	Cis-reg;	malK-III RNA
 RF03010	Gene; sRNA;	mcrA RNA
 RF03011	Gene; sRNA;	Methylophilales-1 RNA
-RF03012	Gene; sRNA;	Mu-gpT-DE RNA
-RF03013	Gene; sRNA;	nadA RNA
+RF03013	Cis-reg; riboswitch;	NAD-I riboswitch aptamer
 RF03014	Gene; sRNA;	Transposase-1 RNA
 RF03015	Gene; sRNA;	Transposase-2 RNA
 RF03016	Gene; sRNA;	RT-12 RNA
 RF03017	Gene; sRNA;	RT-13 RNA
 RF03018	Gene; sRNA;	RT-15 RNA
-RF03019	Gene; sRNA;	RT-16 RNA
 RF03020	Gene; sRNA;	RT-17 RNA
 RF03021	Gene; sRNA;	RT-18 RNA
-RF03022	Gene; sRNA;	RT-10 RNA
+RF03022	Gene; RT-template;	Bacteriophage Diversity-Generating Retroelement RNA
 RF03023	Gene; sRNA;	rpfG RNA
 RF03024	Cis-reg;	Rothia-sucC RNA
 RF03025	Gene; sRNA;	RT-4 RNA
@@ -1073,6 +1014,7 @@ RF03037	Gene; sRNA;	PAGEV RNA
 RF03038	Cis-reg;	nhaA-II RNA
 RF03039	Cis-reg;	Peptidase-S11 RNA
 RF03040	Cis-reg;	PGK RNA
+RF03041	Gene; sRNA;	poplar-1 RNA
 RF03042	Gene; sRNA;	porB RNA
 RF03043	Gene; sRNA;	Prevotella-2 RNA
 RF03044	Gene; sRNA;	Proteo-phage-1 RNA
@@ -1080,7 +1022,7 @@ RF03045	Gene; sRNA;	proV RNA
 RF03046	Gene; sRNA;	Pseudomonadales-1 RNA
 RF03050	Gene; sRNA;	RAGATH-25 RNA
 RF03052	Gene; sRNA;	RAGATH-28 RNA
-RF03054	Cis-reg;	NMT1 RNA
+RF03054	Cis-reg; riboswitch;	Xanthine riboswitch aptamer (NMT1 RNA)
 RF03056	Gene; sRNA;	RAGATH-35 RNA
 RF03057	Cis-reg; riboswitch;	nhaA-I RNA
 RF03058	Cis-reg; riboswitch;	sul1 RNA
@@ -1096,7 +1038,7 @@ RF03067	Cis-reg;	terC RNA
 RF03068	Gene; sRNA;	RT-3 RNA
 RF03069	Cis-reg;	malK-I RNA
 RF03070	Gene; sRNA;	ssNA-helicase RNA
-RF03071	Cis-reg; riboswitch;	DUF1646 RNA
+RF03071	Cis-reg; riboswitch;	Na+ riboswitch aptamer (DUF1646)
 RF03072	Cis-reg; riboswitch;	raiA RNA
 RF03073	Gene; sRNA;	RT-19 RNA
 RF03074	Cis-reg;	Rhodo-rpoB RNA
@@ -1125,3 +1067,85 @@ RF03112	Gene; sRNA;	Staphylococcus-1 RNA
 RF03113	Gene; sRNA;	Poribacteria-1 RNA
 RF03114	Gene; sRNA;	RT-1 RNA
 RF03115	Gene; sRNA;	KDPG-aldolase RNA
+RF03126	Cis-reg; leader;	L20-Deltaproteobacteria ribosomal protein leader
+RF03127	Cis-reg; leader;	L13-Bacteroidia ribosomal protein leader
+RF03128	Cis-reg; leader;	L31-Coriobacteria ribosomal protein leader
+RF03129	Cis-reg; leader;	L31-Corynebacteriaceae ribosomal protein leader
+RF03130	Cis-reg; leader;	L19-Flavobacteria ribosomal protein leader
+RF03131	Cis-reg; leader;	L25-Gammaproteobacteria ribosomal protein leader
+RF03132	Cis-reg; leader;	L17-Actino-Proteobacteria ribosomal protein leader
+RF03133	Cis-reg; leader;	S4-Fusobacteriales ribosomal protein leader
+RF03134	Cis-reg; leader;	S6-S18-Chlorobi ribosomal protein leader
+RF03136	Cis-reg; leader;	S10-Clostridia ribosomal protein leader
+RF03138	Cis-reg; leader;	S16-Flavobacteria ribosomal protein leader
+RF03139	Cis-reg; leader;	S4-Bacteroidia ribosomal protein leader
+RF03140	Cis-reg; leader;	S4-Clostridia ribosomal protein leader
+RF03141	Cis-reg; leader;	S4-Flavobacteria ribosomal protein leader
+RF03142	Cis-reg; leader;	L2-Alphaproteobacteria ribosomal protein leader
+RF03147	Gene; sRNA;	RAGATH-10 RNA
+RF03151	Cis-reg; leader;	Cyanobacterial ribosomal protein S1 leader
+RF03155	Cis-reg;	TD-1 RNA
+RF03156	Cis-reg; leader;	L31-Firmicutes ribosomal protein leader
+RF03157	Cis-reg; leader;	L31-Gammaproteobacteria ribosomal protein leader
+RF03158	Cis-reg; leader;	L31-Actinobacteria ribosomal protein leader
+RF03160	Gene; ribozyme;	type-P1 twister ribozyme
+RF03161	Cis-reg; leader;	S15-Flavobacteria ribosomal protein leader
+RF03162	Gene; sRNA;	TD-2 RNA
+RF03163	Gene; antisense;	a1, b1 targets of C4 antisense RNA
+RF03164	Cis-reg; riboswitch;	NiCo-AnGGAG riboswitch aptamer
+RF03165	Cis-reg; riboswitch;	2dG-II purine riboswitch aptamer
+RF03166	Cis-reg; riboswitch;	glycine-GGAnGA riboswitch aptamer
+RF03167	Cis-reg; riboswitch;	c-di-GMP-I-GGC riboswitch aptamer
+RF03168	Cis-reg; riboswitch;	c-di-GMP-I-UAU riboswitch aptamer
+RF03169	Cis-reg; riboswitch;	c-di-GMP-II-GAG riboswitch aptamer
+RF03170	Cis-reg; riboswitch;	c-di-GMP-II-GCG riboswitch aptamer
+RF03530	Cis-reg;	cis-regulatory element of the bglG/LicT operon
+RF03531	Gene; sRNA;	Clostridioides difficile sRNA included into helicase gene
+RF03532	Cis-reg;	Cis-regulator of HTH transcription factor
+RF03533	Gene; sRNA;	Clostridioides difficile sRNA SQ1002
+RF03534	Gene; sRNA;	Staphylococcus sRNA71 small RNA
+RF03535	Cis-reg;	Staphylococcus aureus small RNA TEG147
+RF03545	Cis-reg;	Insect-specific Flavivirus 3' UTR cis-acting replication element (CRE)
+RF04177	Gene; sRNA;	Bacteroides sRNA BTnc201
+RF04178	Gene; sRNA;	Bacteroides sRNA BTnc005
+RF04179	Gene; sRNA;	Bacteroides sRNA BTnc049
+RF04180	Gene; sRNA;	Bacteroides sRNA BTnc231
+RF04181	Gene; sRNA;	rteR sRNA
+RF04182	Gene; sRNA;	GibS sRNA
+RF04183	Gene;	Bacteroidales small SRP
+RF04184	Gene; sRNA;	Bacteroides sRNA BTnc060
+RF04189	Cis-reg;	icd-II ncRNA motif
+RF04192	Cis-reg;	carA ncRNA motif
+RF04310	Cis-reg;	nqrA-II ncRNA motif
+RF04311	Cis-reg;	dauA ncRNA motif
+RF04312	Cis-reg;	trpB ncRNA motif
+RF04313	Cis-reg;	aspC ncRNA motif
+RF04314	Cis-reg;	opuB ncRNA motif
+RF04315	Cis-reg;	manA_II ncRNA motif
+RF04316	Cis-reg;	mgtE ncRNA motif
+RF04317	Cis-reg;	aceE-II ncRNA motif
+RF04318	Cis-reg;	idnO ncRNA motif
+RF04319	Gene; sRNA;	Bacteroidetes FopS (family of paralogous sRNAs)
+RF04320	Gene; sRNA;	RsmV RNA family
+RF04365	Cis-reg; riboswitch;	Lactobacillales mini-NAD-II riboswitch aptamer (NMN motif)
+RF04366	Gene; RT-template;	Defense associated reverse transcriptase (DRT3) RNA
+RF04368	Cis-reg; thermoregulator;	cpxP thermoswitch
+RF04370	Cis-reg; thermoregulator;	lpxP thermoswitch
+RF04447	Gene; sRNA;	Bridge recombination system RNA (IS621)
+RF04448	Gene; sRNA;	Xanthomonadaceae sRNA sX15
+RF04449	Gene; sRNA;	Bridge recombination system RNA (IS1111)
+RF04450	Gene; sRNA;	Bridge recombination system RNA (ISAzs32)
+RF04451	Gene; sRNA;	Bridge recombination system RNA (ISCARN28)
+RF04452	Gene; sRNA;	Bridge recombination system RNA (ISAar29)
+RF04453	Gene; sRNA;	Bridge recombination system RNA (ISPpu10)
+RF04454	Gene; sRNA;	Bridge recombination system RNA (ISEch11)
+RF04461	Cis-reg; thermoregulator;	Neisseria meningitidis cssA RNA thermometer
+RF04462	Gene;	Retron-Eco1 (Ec86) msr RNA
+RF04464	Cis-reg;	Phage HK022 put antiterminator RNA
+RF04469	Gene; sRNA;	TnpB-associated omega RNA (reRNA scaffold)
+RF04470	Cis-reg;	Clostridia nitrogen-assimilation ANTAR target
+RF04471	Cis-reg;	Paenibacillaceae nitrite reductase ANTAR target
+RF04472	Cis-reg;	Paenibacillaceae nitrate transporter ANTAR target
+RF04473	Cis-reg;	Ethanolamine utilization (eut) ANTAR target
+RF04474	Intron;	Circularly permuted group II intron
+RF04475	Cis-reg; riboswitch;	Planctomycetota mini-NAD-II riboswitch aptamer (NMN motif)

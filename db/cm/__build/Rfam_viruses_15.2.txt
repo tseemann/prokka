@@ -1,20 +1,15 @@
-RF00004	Gene; snRNA; splicing;	U2 spliceosomal RNA
 RF00008	Gene; ribozyme;	Hammerhead ribozyme (type III)
-RF00024	Gene;	Vertebrate telomerase RNA
+RF00024	Gene; RT-template;	Vertebrate telomerase RNA
 RF00028	Intron;	Group I catalytic intron
-RF00029	Intron;	Group II catalytic intron
-RF00032	Cis-reg;	Histone 3' UTR stem-loop
 RF00036	Cis-reg;	HIV Rev response element
 RF00041	Cis-reg;	Enteroviral 3' UTR element
-RF00044	Gene;	Bacteriophage pRNA
+RF00044	Gene;	3WJ core of Phi29 Bacteriophage pRNA
 RF00048	Cis-reg;	Enterovirus cis-acting replication element
 RF00061	Cis-reg; IRES;	Hepatitis C virus internal ribosome entry site
 RF00094	Gene; ribozyme;	Hepatitis delta virus ribozyme
 RF00102	Gene;	VA RNA
-RF00106	Gene; antisense;	RNAI
 RF00164	Cis-reg;	Coronavirus 3' stem-loop II-like motif (s2m)
 RF00165	Cis-reg;	Coronavirus 3' UTR pseudoknot
-RF00170	Gene;	Retron msr RNA
 RF00171	Cis-reg;	Tombusvirus 5' UTR
 RF00173	Gene; ribozyme;	Hairpin ribozyme
 RF00175	Cis-reg;	Human immunodeficiency virus type 1 dimerisation initiation site
@@ -26,7 +21,7 @@ RF00192	Cis-reg;	Bovine leukaemia virus RNA packaging signal
 RF00193	Cis-reg;	Citrus tristeza virus replication signal
 RF00194	Cis-reg;	Rubella virus 3' cis-acting element
 RF00196	Cis-reg;	Alfalfa mosaic virus RNA 1 5' UTR stem-loop
-RF00209	Cis-reg; IRES;	Pestivirus internal ribosome entry site (IRES)
+RF00209	Cis-reg; IRES;	Pestivirus internal ribosome entry site (IRES) including 5'UTR SLI
 RF00210	Cis-reg; IRES;	Aphthovirus internal ribosome entry site (IRES)
 RF00214	Cis-reg;	Retrovirus direct repeat 1 (dr1)
 RF00215	Cis-reg;	Tombus virus defective interfering (DI) RNA region 3
@@ -52,20 +47,17 @@ RF00384	Cis-reg;	Poxvirus AX element late mRNA cis-regulatory element
 RF00385	Cis-reg;	Infectious bronchitis virus D-RNA
 RF00386	Cis-reg;	Enterovirus 5' cloverleaf cis-acting replication element
 RF00389	Cis-reg;	Bamboo mosaic virus satellite RNA cis-regulatory element
-RF00390	Cis-reg;	UPSK RNA
+RF00390	Cis-reg;	turnip yellow mosaic virus upstream pseudo-knot (TYMV_upPK)
 RF00434	Cis-reg;	Luteovirus cap-independent translation element (BTE)
 RF00448	Cis-reg; IRES;	Epstein-Barr virus nuclear antigen (EBNA) IRES
 RF00453	Cis-reg;	Cardiovirus cis-acting replication element (CRE)
 RF00458	Cis-reg; IRES;	Cripavirus internal ribosome entry site (IRES)
 RF00459	Cis-reg;	Mason-Pfizer monkey virus packaging signal
-RF00465	Cis-reg;	Japanese encephalitis virus (JEV) hairpin structure
 RF00467	Cis-reg;	Rous sarcoma virus (RSV) primer binding site (PBS)
 RF00468	Cis-reg;	Hepatitis C virus stem-loop VII
-RF00469	Cis-reg;	Hepatitis C stem-loop IV
 RF00470	Cis-reg;	Togavirus 5' plus strand cis-regulatory element
 RF00480	Cis-reg; frameshift_element;	HIV Ribosomal frameshift signal
-RF00481	Cis-reg;	Hepatitis C virus 3'X element
-RF00496	Cis-reg;	Coronavirus SL-III cis-acting replication element (CRE)
+RF00481	Cis-reg;	Hepatitis C virus 3' X element
 RF00498	Cis-reg; leader;	Equine arteritis virus leader TRS hairpin (LTH)
 RF00499	Cis-reg;	Human parechovirus 1 (HPeV1) cis regulatory element (CRE)
 RF00500	Cis-reg;	Turnip crinkle virus (TCV) repressor of minus strand synthesis H5
@@ -74,21 +66,20 @@ RF00502	Cis-reg;	Turnip crinkle virus (TCV) core promoter hairpin (Pr)
 RF00507	Cis-reg; frameshift_element;	Coronavirus frameshifting stimulation element
 RF00510	Cis-reg;	Tombusvirus internal replication element (IRE)
 RF00511	Cis-reg; IRES;	Kaposi's sarcoma-associated herpesvirus internal ribosome entry site
-RF00524	Cis-reg;	R2 RNA element
 RF00525	Cis-reg;	Flavivirus DB element
 RF00550	Cis-reg;	Hepatitis E virus cis-reactive element
-RF00617	Cis-reg;	flavivirus capsid hairpin cHP
+RF00617	Cis-reg;	Flavivirus capsid hairpin cHP
 RF00620	Cis-reg;	Hepatitis C alternative reading frame stem-loop
-RF00863	Gene; miRNA;	microRNA mir-BART17
-RF00864	Gene; miRNA;	microRNA mir-BART20
-RF00866	Gene; miRNA;	microRNA mir-BART3
-RF00867	Gene; miRNA;	microRNA mir-BART5
-RF00868	Gene; miRNA;	microRNA mir-BART15
-RF00869	Gene; miRNA;	microRNA mir-BART7
-RF00874	Gene; miRNA;	microRNA mir-BART12
-RF01009	Gene; miRNA;	microRNA mir-M7
+RF00863	Gene; miRNA;	mir-BART17 microRNA precursor family
+RF00864	Gene; miRNA;	mir-BART20 microRNA precursor family
+RF00866	Gene; miRNA;	mir-BART3 microRNA precursor family
+RF00867	Gene; miRNA;	mir-BART5 microRNA precursor family
+RF00868	Gene; miRNA;	mir-BART15 microRNA precursor family
+RF00869	Gene; miRNA;	mir-BART7 microRNA precursor family
+RF00874	Gene; miRNA;	mir-BART12 microRNA precursor family
+RF01009	Gene; miRNA;	mir-M7 microRNA precursor family
 RF01047	Cis-reg;	HBV RNA encapsidation signal epsilon
-RF01051	Cis-reg;	Cyclic di-GMP-I riboswitch
+RF01051	Cis-reg; riboswitch;	c-di-GMP-I riboswitch aptamer
 RF01072	Cis-reg;	Pseudoknot of upstream pseudoknot domain (UPD) of the 3'UTR
 RF01073	Cis-reg;	Gag/pol translational readthrough site
 RF01074	Cis-reg; frameshift_element;	Putative RNA-dependent RNA polymerase ribosomal frameshift site
@@ -129,27 +120,17 @@ RF01313	Cis-reg;	Avian HBV RNA encapsidation signal epsilon
 RF01380	Cis-reg;	Human immunodeficiency virus type 1 major splice donor
 RF01381	Cis-reg;	HIV-1 stem-loop 3 Psi packaging signal
 RF01382	Cis-reg;	HIV-1 stem-loop 4 packaging signal
-RF01386	Gene; sRNA;	isrB Hfq binding RNA
-RF01394	Gene; sRNA;	isrK Hfq binding RNA
-RF01412	Gene; sRNA;	BsrG
 RF01415	Cis-reg;	Flavivirus 3'UTR stem loop IV
 RF01417	Cis-reg;	Retroviral 3'UTR stability element
 RF01418	Cis-reg;	HIV pol-1 stem loop
 RF01453	Cis-reg;	3'TE-DR1 translation enhancer element
 RF01454	Cis-reg;	5'UTR enhancer element
-RF01458	Gene; antisense;	Listeria snRNA rli23
-RF01466	Gene; sRNA;	Listeria sRNA rli34
-RF01479	Gene; sRNA;	Listeria sRNA rli48
-RF01486	Cis-reg;	Listeria sRNA rli62
-RF01492	Gene; sRNA;	Listeria sRNA rli28
-RF01497	Cis-reg;	ALIL pseudoknot
 RF01508	Cis-reg;	Barley yellow dwarf virus 5'UTR
 RF01516	Gene; snRNA; snoRNA; CD-box;	Human herpesvirus 1 small nucleolar RNA
-RF01668	Gene; sRNA;	Pseudomonas sRNA P10
 RF01695	Gene; antisense;	C4 antisense RNA
-RF01704	Cis-reg;	Downstream peptide RNA
+RF01704	Cis-reg; riboswitch;	Glutamine-II riboswitch aptamer
 RF01717	Cis-reg;	PhotoRC-II RNA
-RF01739	Cis-reg; riboswitch;	Glutamine riboswitch
+RF01739	Cis-reg; riboswitch;	Glutamine riboswitch aptamer (glnA leader)
 RF01745	Cis-reg;	manA RNA
 RF01761	Cis-reg;	wcaG RNA
 RF01768	Cis-reg; frameshift_element;	ribosomal frameshift site
@@ -157,7 +138,6 @@ RF01785	Cis-reg; frameshift_element;	ribosomal frameshift site
 RF01789	Gene; sRNA;	Epstein-Barr virus EBER1
 RF01790	Cis-reg; frameshift_element;	ribosomal frameshift site
 RF01792	Cis-reg; frameshift_element;	ribosomal frameshift site
-RF01794	Gene; antitoxin;	sok antitoxin (CssrC)
 RF01802	Gene; snRNA;	Herpesvirus saimiri U RNA1/RNA2
 RF01804	Cis-reg; thermoregulator;	Lambda phage CIII thermoregulator element
 RF01828	Gene; sRNA;	Small pathogenicity island RNA D
@@ -170,20 +150,14 @@ RF01838	Cis-reg; frameshift_element;	sobemovirus ribosomal frameshift elemental
 RF01839	Cis-reg; frameshift_element;	eastern equine encephalitis ribosomal frameshift element
 RF01840	Cis-reg; frameshift_element;	ribosomal frameshift element
 RF01841	Cis-reg; frameshift_element;	venezuelan equine encephalitis virus ribosomal frameshift element
-RF01940	Gene; miRNA;	microRNA hvt-mir-H9
-RF02004	Intron;	Group II catalytic intron D1-D4-5
-RF02012	Intron;	Group II catalytic intron D1-D4-7
+RF01940	Gene; miRNA;	hvt-mir-H9 microRNA precursor family
 RF02032	Gene;	Giant, ornate, lake- and Lactobacillales-derived (GOLLD) RNA
 RF02033	Gene;	HNH endonuclease-associated RNA and ORF (HEARO) RNA
-RF02076	Gene; sRNA;	Gammaproteobacterial sRNA STnc100
-RF02111	Gene;	IS009
-RF02221	Gene; sRNA;	sRNA-Xcc1
 RF02276	Gene; ribozyme;	Hammerhead ribozyme (type II)
 RF02340	Cis-reg;	Dengue virus SLA
 RF02359	Cis-reg;	Bacteriophage MS2 operator hairpin
 RF02415	Gene; sRNA;	Listeria sRNA rliG
 RF02416	Cis-reg;	Turnip crinkle virus 3'UTR
-RF02435	Gene; sRNA;	Streptococcus sRNA SpF41
 RF02455	Cis-reg;	Dianthovirus RNA2 cap-independent translation element
 RF02456	Cis-reg;	Dianthovirus RNA2 3'UTR stem loops
 RF02457	Cis-reg;	Tombusvirus 3' cap-independent translation element
@@ -191,49 +165,110 @@ RF02458	Cis-reg;	Aureusvirus cap-independent translation element
 RF02459	Cis-reg;	Necrovirus cap-independent translation element
 RF02460	Cis-reg;	Satellite tobacco necrosis virus cap-independent translation element
 RF02461	Cis-reg;	Blackcurrant reversion virus cap-independent translation element
-RF02521	Cis-reg;	Pea enation mosaic virus-2 cap-independent translation element
+RF02521	Cis-reg;	Panicum mosaic virus cap-independent translation enhancer RNA (PTE)
 RF02522	Cis-reg;	Pea enation mosaic virus-2 cap-independent translation element
 RF02532	Cis-reg;	Murine norovirus 3'UTR
 RF02533	Cis-reg;	Hepatitis A virus (HAV) cis-acting replication element (CRE)
 RF02534	Cis-reg;	Norovirus cis-acting replication element (CRE)
 RF02536	Cis-reg;	Avian encephalitis virus (AEV) cis-acting replication element (CRE)
-RF02549	Cis-reg;	Pseudoknot PSK3
-RF02577	Gene; sRNA;	S. aureus tsr24 small RNA
-RF02585	Cis-reg;	Hepatitis C virus RNA packaging signal
-RF02586	Cis-reg;	Hepatitis C virus RNA packaging signal 733
-RF02587	Cis-reg;	Hepatitis C virus RNA packaging signal 4629
-RF02588	Cis-reg;	Hepatitis C virus RNA packaging signal 6067
 RF02589	Gene; sRNA;	S. pyogenes small RNA 779816
 RF02595	Gene;	Epstein-Barr virus stable intronic sequence RNA 1
 RF02598	Gene;	Epstein-Barr virus stable intronic sequence RNA 2
 RF02626	Gene; sRNA;	Wolbachia sRNA 59
 RF02658	Cis-reg; IRES;	Rhopalosiphum padi virus 5'UTR internal ribosome entry site
 RF02672	Gene; sRNA;	Small pathogenicity island RNA X
-RF02679	Gene; ribozyme;	Pistol ribozyme
-RF02702	Gene; sRNA;	Anti GcvB sRNA
-RF02703	Gene; sRNA;	Anti stx2 sRNA
+RF02678	Gene; ribozyme;	Hatchet ribozyme
+RF02686	Gene; ribozyme;	RAGATH-6 RNA
 RF02712	Gene; sRNA;	Epstein-Barr virus EBER2
-RF02743	Gene; antisense;	Saccharopolyspora sRNA 389
 RF02816	Cis-reg;	Hepatitis B virus post-transcriptional regulatory element 1151-1410
-RF02838	Gene; sRNA;	Enterococcus sRNA 55
-RF02848	Gene; sRNA;	Enterococcus sRNA B11
-RF02855	Gene; antisense;	Yersinia sRNA 251
 RF02892	Gene; antisense;	Bacillus SR6 antitoxin
 RF02897	Gene; sRNA;	Staphylococcus sRNA 808
-RF02900	Gene; sRNA;	Aggregatibacter sRNA 82
-RF02910	Cis-reg;	Coronavirus 5' stem-loops 1-2
 RF02911	Cis-reg;	Baculoviridae Nucleocapsid Assembly essential Element
-RF02921	Gene; sRNA;	RT-14 RNA
-RF02924	Gene; sRNA;	skipping-rope RNA
-RF02931	Gene; sRNA;	Bacilli-1 RNA
-RF02944	Gene; sRNA;	c4-2 RNA
-RF02996	Gene; sRNA;	int-alpA RNA
-RF03003	Cis-reg;	GP20-b RNA
 RF03010	Gene; sRNA;	mcrA RNA
-RF03021	Gene; sRNA;	RT-18 RNA
-RF03022	Gene; sRNA;	RT-10 RNA
-RF03044	Gene; sRNA;	Proteo-phage-1 RNA
+RF03022	Gene; RT-template;	Bacteriophage Diversity-Generating Retroelement RNA
+RF03048	Gene; sRNA;	RAGATH-20 RNA
 RF03064	Gene; sRNA;	RAGATH-18 RNA
-RF03075	Gene; sRNA;	DUF3800-VIII RNA
-RF03085	Gene; sRNA;	abiF RNA
-RF03087	Gene; sRNA;	ROOL RNA
+RF03098	Gene; sRNA;	RAGATH-22 RNA
+RF03105	Gene; sRNA;	RAGATH-7-assoc RNA
+RF03116	Cis-reg;	Alphacoronavirus 5'UTR
+RF03117	Cis-reg;	Betacoronavirus 5'UTR
+RF03118	Cis-reg;	Gammacoronavirus 5'UTR
+RF03119	Cis-reg;	Deltacoronavirus 5'UTR
+RF03120	Cis-reg;	Sarbecovirus 5'UTR
+RF03121	Cis-reg;	Alphacoronavirus 3'UTR
+RF03122	Cis-reg;	Betacoronavirus 3'UTR
+RF03123	Cis-reg;	Gammacoronavirus 3'UTR
+RF03124	Cis-reg;	Deltacoronavirus 3'UTR
+RF03125	Cis-reg;	Sarbecovirus 3'UTR
+RF03145	Gene; sRNA;	RAGATH-14 RNA
+RF03146	Gene; sRNA;	RAGATH-9 RNA
+RF03149	Gene; sRNA;	RAGATH-12 RNA
+RF03150	Gene; sRNA;	RAGATH-15 RNA
+RF03152	Gene; ribozyme;	RAGATH-1 hammerhead ribozyme
+RF03159	Gene; sRNA;	RAGATH-7 RNA
+RF03160	Gene; ribozyme;	type-P1 twister ribozyme
+RF03163	Gene; antisense;	a1, b1 targets of C4 antisense RNA
+RF03200	Gene; miRNA;	mir-BART13 microRNA precursor family
+RF03216	Gene; miRNA;	mir-BART10 microRNA precursor family
+RF03233	Gene; miRNA;	hvt-mir-H16 microRNA precursor family
+RF03294	Gene; miRNA;	mir-H3 microRNA precursor family
+RF03484	Gene; miRNA;	mir-K12-10 microRNA precursor family
+RF03536	Cis-reg;	Tick-borne Flavivirus exoribonuclease-resistant RNA element
+RF03537	Cis-reg;	Tick-borne Flavivirus short stem-loop SL6
+RF03538	Cis-reg;	Tick-borne Flavivirus 3' UTR cis-acting replication element (CRE)
+RF03539	Cis-reg;	No-known vector Flavivirus exoribonuclease-resistant RNA element
+RF03540	Cis-reg;	No-Known-Vector Flavivirus 3' UTR cis-acting replication element (CRE)
+RF03541	Cis-reg;	Insect-specific Flavivirus exoribonuclease-resistant RNA element
+RF03542	Cis-reg;	Insect-Specific Flavivirus 3' UTR repeats Ra and Rb elements
+RF03543	Cis-reg;	Insect-Specific Flavivirus 3' UTR repeats Rb
+RF03544	Cis-reg;	Insect-Specific Flavivirus 3' UTR repeats Ra
+RF03545	Cis-reg;	Insect-specific Flavivirus 3' UTR cis-acting replication element (CRE)
+RF03546	Cis-reg;	Flavivirus 5' UTR
+RF03547	Cis-reg;	General Flavivirus exoribonuclease-resistant RNA element
+RF03563	Gene; miRNA;	mir-BART16 microRNA precursor family
+RF03575	Gene; miRNA;	mir-rL1-14 microRNA precursor family
+RF03582	Gene; miRNA;	mir-m22-1 microRNA precursor family
+RF03610	Gene; miRNA;	mir-H7 microRNA precursor family
+RF03726	Gene; miRNA;	mir-m21-1 microRNA precursor family
+RF03733	Gene; miRNA;	mir-BART14 microRNA precursor family
+RF03805	Gene; miRNA;	bpcv-mir-B1 microRNA precursor family
+RF03812	Gene; miRNA;	mir-BART19 microRNA precursor family
+RF03819	Gene; miRNA;	mir-Ro6-3 microRNA precursor family
+RF03832	Gene; miRNA;	mir-H4 microRNA precursor family
+RF03864	Gene; miRNA;	mir-BART9 microRNA precursor family
+RF03868	Gene; miRNA;	mir-H2 microRNA precursor family
+RF03878	Gene; miRNA;	mir-B6 microRNA precursor family
+RF03890	Gene; miRNA;	mir-B8 microRNA precursor family
+RF03901	Gene; miRNA;	mir-BART18 microRNA precursor family
+RF03910	Gene; miRNA;	mir-H5 microRNA precursor family
+RF03914	Gene; miRNA;	mir-BART21 microRNA precursor family
+RF03934	Gene; miRNA;	mir-m107-1 microRNA precursor family
+RF03964	Gene; miRNA;	mir-H1 microRNA precursor family
+RF04076	Gene; miRNA;	mir-H11 microRNA precursor family
+RF04218	Cis-reg;	Hepatitis C virus stem-loop I
+RF04219	Cis-reg;	J750 non-coding RNA (containing SLSL761 and SL783)
+RF04220	Cis-reg;	SL588 non-coding RNA
+RF04221	Cis-reg;	SL669 non-coding RNA
+RF04279	Gene; miRNA;	mir-H20 microRNA precursor family
+RF04305	Cis-reg;	Hepatitis C virus stem-loop SL1412 RNA
+RF04306	Cis-reg;	Hepatitis C virus stem-loop SL8001 RNA
+RF04307	Cis-reg;	Hepatitis C virus stem-loop SL8670
+RF04308	Cis-reg;	Hepatitis C virus stem-loop SL2531 and SL2549AU
+RF04309	Cis-reg;	Hepatitis C virus J7880 RNA
+RF04322	Cis-reg;	Pestivirus 3' UTR SLI
+RF04323	Gene; sRNA;	Pestivirus 3' UTR SLIV and SLII bovine viral diarrhea virus (BVDV-1)
+RF04324	Gene; sRNA;	Pestivirus 3' UTR SLIV, SLIII and SLII classical swine fever virus
+RF04326	Cis-reg;	Exoribonuclease-resistant RNA (xrRNA) plant-infecting virus (class 3)
+RF04361	Cis-reg;	Flavivirus exoribonuclease-resistant RNA element Class 1a
+RF04362	Cis-reg;	Flavivirus exoribonuclease-resistant RNA element Class 1b
+RF04363	Cis-reg;	Flavivirus exoribonuclease-resistant RNA element Class 2
+RF04381	Cis-reg;	Flavivirus downstream of cyclization sequence pseudoknot (DCS-PK)
+RF04455	Cis-reg; IRES;	Aparavirus-type intergenic region IRES
+RF04456	Cis-reg;	Rous sarcoma virus muPsi packaging signal
+RF04457	Cis-reg;	Mason-Pfizer monkey virus constitutive transport element (CTE)
+RF04458	Gene; RT-template;	Murine leukemia virus U5-primer binding site (U5-PBS) domain
+RF04460	Cis-reg;	HIV-1 intron splicing silencer (ISS) stem-loop
+RF04463	Cis-reg;	Saguaro cactus virus cap-independent translation enhancer (PTE)
+RF04464	Cis-reg;	Phage HK022 put antiterminator RNA
+RF04465	Cis-reg; IRES;	CrPV-like internal ribosome entry site of picorna-like viruses
+RF04466	Cis-reg;	Pseudomonas phage PP7 genome 3' terminal structure
