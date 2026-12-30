@@ -1555,6 +1555,7 @@ sub cleanup_product {
   }
   
   $p =~ s/\s+/ /g;  # make multiple spaces into 1 space
+  $p =~ s/^\s+|\s+$//g;  # trim leading/trailing whitespace
   
   return $p;
 }
