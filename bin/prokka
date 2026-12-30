@@ -204,16 +204,35 @@ sub check_tool {
       my($s) = qx($t->{GETVER});
       if (defined $s) {
         chomp $s;
-        $s =~ $t->{REGEXP} or err("Could not parse version from '$s'");;
-        $t->{VERSION} = version->declare("$1");
-        msg("Determined $toolname version is $t->{VERSION} from '$s'");
-        if (defined $t->{MINVER} and $t->{VERSION} < version->declare("$t->{MINVER}") ) {
-          err("Prokka needs $toolname $t->{MINVER} or higher. Please upgrade and try again.");
+        if ($s =~ $t->{REGEXP}) {
+          $t->{VERSION} = version->declare("$1");
+          msg("Determined $toolname version is $t->{VERSION} from '$s'");
+          if (defined $t->{MINVER} and $t->{VERSION} < version->declare("$t->{MINVER}") ) {
+            my $msg = "Prokka needs $toolname $t->{MINVER} or higher. Please upgrade and try again.";
+            if ($t->{NEEDED}) {
+              err($msg);
+            }
+            else {
+              msg("WARNING: $msg Disabling optional tool '$toolname'.");
+              $t->{HAVE} = 0;
+            }
+          }
+        }
+        elsif ($t->{NEEDED}) {
+          err("Could not parse version from '$s'");
+        }
+        else {
+          msg("WARNING: Could not parse $toolname version from '$s' - disabling optional tool.");
+          $t->{HAVE} = 0;
         }
       }
-      else {
+      elsif ($t->{NEEDED}) {
         err("Could not determine version of $toolname - please install version",
             $t->{MINVER}, "or higher");
+      }
+      else {
+        msg("WARNING: Could not determine version of optional tool '$toolname' - disabling it.");
+        $t->{HAVE} = 0;
       }
     }
   }
