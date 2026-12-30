@@ -948,7 +948,7 @@ my $IS_db = "$dbdir/kingdom/$kingdom/IS";
 if (-r $IS_db) {
   push @database, {
     DB  => $IS_db,
-    SRC => 'similar to AA sequence:ISfinder:',
+    SRC => $compliant ? "" : 'similar to AA sequence:ISfinder:',
     FMT => 'blast',
     CMD => $BLASTPCMD,
     MINCOV => 90,
@@ -962,7 +962,7 @@ my $AMR_db = "$dbdir/kingdom/$kingdom/AMR";
 if (-r $AMR_db) {
   push @database, {
     DB  => $AMR_db,
-    SRC => 'similar to AA sequence:BARRGD:',
+    SRC => $compliant ? "" : 'similar to AA sequence:BARRGD:',
     FMT => 'blast',
     CMD => $BLASTPCMD,
     MINCOV => 90,
