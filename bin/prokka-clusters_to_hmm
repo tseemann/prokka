@@ -15,7 +15,7 @@ use File::Temp qw(tempdir);
 my(@Options, $verbose, $srcdir, $lib, $outdir);
 setOptions();
 
--d $srcdir or die "can't read --srcdir: $srcdir";
+-d $srcdir or die "can't read --dir: $srcdir";
 $lib or die "please specify --lib: PHA PRK ...";
 -d "$srcdir/$lib" or die "invalid --lib: $lib";
 
@@ -38,6 +38,7 @@ print STDERR "Reading: $summ_fn\n";
 open my $summ_fh, '<', $summ_fn;
 my %desc_of;
 while (<$summ_fh>) {
+  chomp;
   my @x = split m/\t/;
   next unless $x[1] =~ m/^$lib/;
   $desc_of{$x[1]} = $x[3];
