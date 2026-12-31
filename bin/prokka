@@ -46,7 +46,7 @@ use Bio::Tools::GuessSeqFormat;
 my @CMDLINE = ($0, @ARGV);
 my $OPSYS = $^O;
 my $EXE = $FindBin::RealScript;
-my $VERSION = "1.16.10";
+my $VERSION = "1.16.11";
 my $AUTHOR = 'Torsten Seemann <torsten.seemann@gmail.com>';
 my $URL = 'https://github.com/tseemann/prokka';
 my $PROKKA_PMID = '24642063';
@@ -1028,7 +1028,7 @@ unless ($kingdom eq 'Viruses') {
 # if --usegenus is enabled 
 # AND user supplies a genus, and we have a custom file (from GenBank) do it first!
 if ($usegenus) {
-  if ($genus and -r "$dbdir/genus/$genus.pin") {
+  if ($genus and (-r "$dbdir/genus/$genus.pin" or -r "$dbdir/genus/$genus.pal")) {
     my $blastdb = "$dbdir/genus/$genus";
     msg("Using custom $genus database for annotation");
     unshift @database, {
@@ -1693,7 +1693,7 @@ sub kingdoms {
 }
 
 sub genera {
-  return map { m{([^/]+)(\.\d+)?\.pin$}; $1 } glob("$dbdir/genus/*.pin");
+  return uniq map { m{([^/]+)(\.\d+)?\.pin$}; $1 } glob("$dbdir/genus/*.pin");
 }
 
 sub hmms {
