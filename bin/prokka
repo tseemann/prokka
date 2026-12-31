@@ -46,7 +46,7 @@ use Bio::Tools::GuessSeqFormat;
 my @CMDLINE = ($0, @ARGV);
 my $OPSYS = $^O;
 my $EXE = $FindBin::RealScript;
-my $VERSION = "1.16.11";
+my $VERSION = "1.16.12";
 my $AUTHOR = 'Torsten Seemann <torsten.seemann@gmail.com>';
 my $URL = 'https://github.com/tseemann/prokka';
 my $PROKKA_PMID = '24642063';
@@ -454,7 +454,11 @@ if ($compliant) {
 my $total_bp = 0;
 while (my $seq = $fin->next_seq) {
   my $id = $seq->id;
-  if ($seq->length < $mincontiglen) {
+  my $s = $seq->seq // '';
+  $s = uc($s);
+  $s =~ s/[*-]//g;      # replace pads/gaps with nothing
+  $s =~ s/[^ACTG]/N/g;  # replace wacky IUPAC with N
+  if (length($s) < $mincontiglen) {
     msg("Skipping short (<$mincontiglen bp) contig: $id");
     next;
   }
@@ -479,10 +483,6 @@ while (my $seq = $fin->next_seq) {
     msg("Contig ID must <= $MAXCONTIGIDLEN chars long: $id");
     err("Please rename your contigs OR try '--centre X --compliant' to generate clean contig names.");
   }
-  my $s = $seq->seq;
-  $s = uc($s);
-  $s =~ s/[*-]//g;      # replace pads/gaps with nothing
-  $s =~ s/[^ACTG]/N/g;  # replace wacky IUPAC with N
 
   $seq->id($id);
   $seq->seq($s);
