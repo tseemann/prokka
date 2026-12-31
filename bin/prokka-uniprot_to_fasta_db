@@ -80,8 +80,8 @@ while (<ARGV>)
       elsif ($de->type eq 'Full' and $de->category eq 'RecName') {
 	$prod = $de->text;
 	if ($prod =~ m/^UPF\d|^Uncharacterized protein|^ORF|^Protein /) {
-          next if ! $hypo;
 	  $prod = $HYPO;
+	  last if ! $hypo;
 	}
       }
       last if $prod and $ec;  # we have some data now, exit out
