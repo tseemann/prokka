@@ -46,7 +46,7 @@ use Bio::Tools::GuessSeqFormat;
 my @CMDLINE = ($0, @ARGV);
 my $OPSYS = $^O;
 my $EXE = $FindBin::RealScript;
-my $VERSION = "1.16.3";
+my $VERSION = "1.16.4";
 my $AUTHOR = 'Torsten Seemann <torsten.seemann@gmail.com>';
 my $URL = 'https://github.com/tseemann/prokka';
 my $PROKKA_PMID = '24642063';
@@ -1130,7 +1130,10 @@ else {
     }
     close $faa;
     
-    next if $count <= 0;
+    if ($count <= 0) {
+      delfile($faa_name);
+      next;
+    }
     msg("There are still $count unannotated CDS left (started with $num_cds)");
     msg("Will use", $db->{FMT}, "to search against", $db->{DB}, "with $cpus CPUs");
 
