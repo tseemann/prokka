@@ -46,7 +46,7 @@ use Bio::Tools::GuessSeqFormat;
 my @CMDLINE = ($0, @ARGV);
 my $OPSYS = $^O;
 my $EXE = $FindBin::RealScript;
-my $VERSION = "1.16.8";
+my $VERSION = "1.16.9";
 my $AUTHOR = 'Torsten Seemann <torsten.seemann@gmail.com>';
 my $URL = 'https://github.com/tseemann/prokka';
 my $PROKKA_PMID = '24642063';
@@ -1052,7 +1052,7 @@ if ($hmms) {
   -r "$hmms.h3i" or err("Your HMM is not indexed, please run: hmmpress $hmms");
   my $src = $hmms;
   $src =~ s{^.*/}{};
-  $src =~ s/.hmm$//;
+  $src =~ s/\.hmm$//;
   msg("Using /inference source as '$src'");
   unshift @database, {
     DB  => $hmms,
