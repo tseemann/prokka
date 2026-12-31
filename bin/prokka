@@ -46,7 +46,7 @@ use Bio::Tools::GuessSeqFormat;
 my @CMDLINE = ($0, @ARGV);
 my $OPSYS = $^O;
 my $EXE = $FindBin::RealScript;
-my $VERSION = "1.16.6";
+my $VERSION = "1.16.7";
 my $AUTHOR = 'Torsten Seemann <torsten.seemann@gmail.com>';
 my $URL = 'https://github.com/tseemann/prokka';
 my $PROKKA_PMID = '24642063';
@@ -852,7 +852,7 @@ if ($tools{signalp}->{HAVE}) {
         msg("Skipping signalp because it can not handle >$SIGNALP_MAXSEQ sequences.");
       }
       else {
-        my $opts = $sigpver==3 ? "signalp -t $gram -f short -m hmm" : ($sigpver==4 ? "signalp -t $gram -f short" : '$(which signalp)'." -tmp $outdir -prefix $outdir/signalp -org $gram -format short -fasta");
+        my $opts = $sigpver==3 ? "signalp -t $gram -f short -m hmm" : ($sigpver==4 ? "signalp -t $gram -f short" : '$(which signalp)'." -tmp \Q$outdir\E -prefix \Q$outdir/signalp\E -org $gram -format short -fasta");
         my $cmd = "$opts \Q$spoutfn\E 2> /dev/null";
         msg("Running: $cmd");
         my $tool = "SignalP:".$tools{signalp}->{VERSION};
@@ -919,7 +919,7 @@ if ($tools{signalp}->{HAVE}) {
             $num_sigpep++;
           } else {
     #        msg("sigp$sigpver: @x");
-            next unless @x==12 and $x[1] =~ m/^SP|TAT|LIPO/; # has sig_pep
+            next unless @x==12 and $x[1] =~ m/^(?:SP|TAT|LIPO)/; # has sig_pep
             my $parent = $cds{ $x[0] };
             my $tpprob;
             if ($x[1] =~ m/^SP/) { $tpprob = $x[2] }
