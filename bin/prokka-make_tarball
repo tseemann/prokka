@@ -12,7 +12,7 @@ echo "Using name: $NAME"
 
 FOLDER="$DESTDIR/$NAME"
 echo "Making fresh folder: $FOLDER"
-if [ -f "$FOLDER" ]; then
+if [ -d "$FOLDER" ]; then
   rm -r "$FOLDER"
 fi
 mkdir "$FOLDER"
