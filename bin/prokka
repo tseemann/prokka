@@ -46,7 +46,7 @@ use Bio::Tools::GuessSeqFormat;
 my @CMDLINE = ($0, @ARGV);
 my $OPSYS = $^O;
 my $EXE = $FindBin::RealScript;
-my $VERSION = "1.16.5";
+my $VERSION = "1.16.6";
 my $AUTHOR = 'Torsten Seemann <torsten.seemann@gmail.com>';
 my $URL = 'https://github.com/tseemann/prokka';
 my $PROKKA_PMID = '24642063';
@@ -1451,7 +1451,7 @@ msg("Generating annotation statistics file");
 open my $txtFh, '>', "$outdir/$prefix.txt";
 select $txtFh;
 
-printf "organism: $genus $species $strain $plasmid\n";
+print "organism: $genus $species $strain $plasmid\n";
 printf "contigs: %d\n", scalar(@seq); 
 printf "bases: %d\n", sum( map { $seq{$_}{DNA}->length } @seq );
 
