@@ -46,7 +46,7 @@ use Bio::Tools::GuessSeqFormat;
 my @CMDLINE = ($0, @ARGV);
 my $OPSYS = $^O;
 my $EXE = $FindBin::RealScript;
-my $VERSION = "1.16.4";
+my $VERSION = "1.16.5";
 my $AUTHOR = 'Torsten Seemann <torsten.seemann@gmail.com>';
 my $URL = 'https://github.com/tseemann/prokka';
 my $PROKKA_PMID = '24642063';
@@ -1064,6 +1064,7 @@ if ($hmms) {
 }
 
 # if user supplies a trusted set of proteins, we try these first!
+my $proteins_faa_tmp;
 if ($proteins) {
   -r $proteins or err("Cannot read --proteins file: $proteins");
   msg("Preparing user-supplied primary BLAST annotation source: $proteins");
@@ -1073,6 +1074,7 @@ if ($proteins) {
   msg("Guessed source was in $format format.");
   if ($format =~ m/^(embl|genbank)$/) {
     $faa_file = "$outdir/proteins.faa";
+    $proteins_faa_tmp = $faa_file;
     msg("Converting $format '$proteins' into Prokka FASTA '$faa_file'");
     runcmd("prokka-genbank_to_fasta_db --format $format \Q$proteins\E > \Q$faa_file\E 2> /dev/null");
   }
@@ -1213,6 +1215,7 @@ else {
 
 if ($proteins) {
   delfile( grep { -e $_ } map { "$outdir/proteins.$_" } qw(psq phr pin pdb pjs pot ptf pto) );
+  delfile($proteins_faa_tmp) if $proteins_faa_tmp;
 }
 
 # . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
